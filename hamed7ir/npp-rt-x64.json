@@ -1,0 +1,52 @@
+{
+  "id": "npp-rt-x64",
+  "name": "Notepad++ RT (x64)",
+  "version": "8.9.9.1",
+  "author": "hamed7ir",
+  "uploader": "hamed7ir",
+  "source": "hamed7ir",
+  "category": "Development",
+  "description": "Notepad++ RT is my unofficial port of Don Ho's Notepad++ 8.9.9.1 to old ARM Windows tablets, and he doesn't make or support it. This is its x64 build, for PCs that want the RT look, also with PGO and ThinLTO. It has a dark mode in the RT colours (Kodi RT purple first), each with its own editor theme, or Notepad++'s classic light look. Its Plugins Admin shows upstream's own x64 plugin list, so every x64 plugin is there, and a plugin that crashes no longer closes Notepad++. It has its own name, window class and settings folder, so it can sit next to an official Notepad++. Notepad++'s translations are included. The ARM32 build for the Surface RT and Surface 2 is a separate entry.",
+  "dateOriginal": "2026-11-29",
+  "dateSource": "2026-11-29",
+  "size": "15044096",
+  "dependencies": [
+    ".NET Framework 4.0 or newer, only for the installer. Windows 8 and newer already have it, and on Windows 7 you may have to install it. Notepad++ RT itself needs nothing else."
+  ],
+  "instructionSteps": [
+    "On Windows 7, the setup needs .NET Framework 4.0 or newer. Install it first if you don't have it.",
+    "Run Npp-RT-Setup-8.9.9.1-x64.exe. It installs only for your user and doesn't need admin. In the setup you pick the look (dark in an RT colour, or classic light), and whether you want Edit with Notepad++ RT in the Explorer menu, Open with for text files and a desktop shortcut.",
+    "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+    "To change the look later, use Preferences > Dark Mode.",
+    "Once a day Notepad++ RT checks GitHub for a newer version. Update now downloads the new setup, checks its SHA-256 and runs it, and ? > Update Notepad++ checks right away. A newer setup updates in place and keeps your settings."
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/hamed7ir/npp-rt",
+    "https://github.com/hamed7ir/npp-rt/releases/tag/8.9.9.1",
+    "https://github.com/notepad-plus-plus/notepad-plus-plus",
+    "https://notepad-plus-plus.org/"
+  ],
+  "architecture": "x86-64",
+  "installParameters": [],
+  "DownloadPath": "Npp-RT-Setup-8.9.9.1-x64.exe",
+  "fileType": "exe",
+  "uninstallParameters": [],
+  "isPortable": false,
+  "compatibility": [
+    "7",
+    "8.0",
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/npp-rt/refs/tags/8.9.9.1/npp-rt/branding/poster/icon.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/hamed7ir/npp-rt/refs/tags/8.9.9.1/npp-rt/branding/poster-8.9.9.1.png"
+  ],
+  "downloadUrl": "https://github.com/hamed7ir/npp-rt/releases/download/8.9.9.1/Npp-RT-Setup-8.9.9.1-x64.exe",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
