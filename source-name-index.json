@@ -325,6 +325,55 @@
     "isTrial": false
   },
   {
+    "id": "fort-rt",
+    "name": "Fort Firewall RT",
+    "version": "3.21.2-pre1",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Utilities",
+    "description": "Fort Firewall RT is Fort Firewall 3.21.2 for the Surface RT and Surface 2, on Windows RT 8.1 and Windows 10 ARM32 (build 15035), with its own firewall driver built for 32-bit ARM. This is a pre-release: please test it and tell me what works and what doesn't. On a Surface 2 with Windows 10 ARM32 15035 the driver loads and filters, and programs show up in Fort when they go online. It's not tested on Windows RT 8.1 yet, and it can't run on ARM64 Windows, because its driver is built for 32-bit ARM. Fort works without Windows Firewall: it learns your programs, asks about new ones, and has rules per program, blocklists, speed limits and a connection log. Its driver is test-signed, so Secure Boot has to be off and test mode on. There is no installer yet: Ecureuil unzips it, and you start it as administrator. It has a dark theme with the RT colours, and its own name, services and settings, so it never mixes with an official Fort. This package is in English only. It's my unofficial build of Fort Firewall by Nodir Temirkhodjaev, so please report problems to me.",
+    "dateOriginal": "2026-11-28",
+    "dateSource": "2026-11-28",
+    "size": "12016135",
+    "dependencies": [
+      "Secure Boot off, for example with Yahallo or the Golden Key.",
+      "Test mode on, because the driver is test-signed and Windows loads it only in test mode."
+    ],
+    "instructionSteps": [
+      "Turn Secure Boot off first, for example with Yahallo or the Golden Key.",
+      "Turn test mode on: in an administrator command prompt run bcdedit /set {current} testsigning on, then reboot. It lets any test-signed driver load and shows Test Mode on the desktop. If BitLocker or device encryption is on, have your recovery key ready, or suspend it first. To undo it later, run bcdedit /set {current} testsigning off and reboot.",
+      "There is no installer yet: Ecureuil unzips Fort Firewall RT and adds a Start menu shortcut. Right-click the shortcut and choose Run as administrator. The first start copies the driver to C:\\Windows\\System32\\drivers and creates the fortfwrt service.",
+      "Fort sits in the tray. For the first 60 seconds it allows new programs by itself, then it asks about each new program with a small alert. Allow or block it there.",
+      "Fort keeps its settings and lists in its own folder (FortFirewallRT\\Data), and it blocks nothing while it's closed.",
+      "Before you update or uninstall it in Ecureuil, quit Fort from the tray and run cleanup.cmd as administrator. It removes Fort's firewall rules and the driver. cleanup.cmd is one folder above FortFirewall.exe (right-click the shortcut, Open file location). Ecureuil then deletes the folder, with Fort's settings.",
+      "To report a problem, run report.cmd (next to cleanup.cmd) as administrator and send the folder it makes, with a few words about what happened."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/fort-rt",
+      "https://github.com/hamed7ir/fort-rt/releases/tag/v3.21.2-pre1",
+      "https://github.com/tnodir/fort"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "FortFirewallRT-3.21.2-pre1-arm32/FortFirewallRT/FortFirewall.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/fort-rt/refs/tags/v3.21.2-pre1/src/ui/icons/fort-96.png",
+    "screenshots": [],
+    "downloadUrl": "https://github.com/hamed7ir/fort-rt/releases/download/v3.21.2-pre1/FortFirewallRT-3.21.2-pre1-arm32.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
     "id": "kodi-rt-x64",
     "name": "Kodi RT (x64)",
     "version": "1.1",
@@ -531,20 +580,20 @@
   {
     "id": "mdm-rt-x64",
     "name": "MDM RT (x64)",
-    "version": "0.5.2",
+    "version": "1.1",
     "author": "hamed7ir",
     "uploader": "hamed7ir",
     "source": "hamed7ir",
     "category": "Utilities",
-    "description": "MDM RT is my unofficial fork of Ahmed Nefzaoui's Mister Download Manager 0.5.2, made for old ARM Windows tablets, and he doesn't make or support it. This is its x64 build for 64-bit Windows 10 and 11, with ThinLTO. It downloads files, videos and torrents (magnet links too), resumes after a dropped connection, and has queues with a scheduler. For videos it gets the official yt-dlp and FFmpeg itself, like Mister Download Manager does. The browser extension works in Venetium, Chrome, Edge, Brave and Firefox. It has 7-Zip RT's dark look in Kodi RT purple, or another colour, and its own data folder and settings, so it can sit next to an official Mister Download Manager. The ARM32 build for the Surface RT and Surface 2 is a separate entry.",
-    "dateOriginal": "2026-11-25",
-    "dateSource": "2026-11-25",
-    "size": "21339648",
+    "description": "MDM RT is my unofficial fork of Ahmed Nefzaoui's Mister Download Manager, made for old ARM Windows tablets, and he doesn't make or support it. This is its x64 build for 64-bit Windows 10 and 11, with ThinLTO. From 1.1 on it has its own version numbers, and 1.1 has everything Mister Download Manager got up to 2026-11-26. It downloads files, videos and torrents (magnet links too), resumes after a dropped connection, and has queues with a scheduler. For videos it gets the official yt-dlp and FFmpeg itself, like Mister Download Manager does. The browser extension works in Venetium, Chrome, Edge, Brave and Firefox. It has 7-Zip RT's dark look in Kodi RT purple, or another colour, and its own data folder and settings, so it can sit next to an official Mister Download Manager. The ARM32 build for the Surface RT and Surface 2 is a separate entry.",
+    "dateOriginal": "2026-11-28",
+    "dateSource": "2026-11-28",
+    "size": "27944448",
     "dependencies": [
       ".NET Framework 4.0 or newer, only for the installer. Windows 10 and 11 already have it."
     ],
     "instructionSteps": [
-      "Run MDM-RT-Setup-0.5.2-x64.exe. It installs only for your user (to %LocalAppData%\\Programs\\MDM RT) and doesn't need admin. In the setup you pick your colour, and whether browsers hand downloads to MDM RT, whether it starts with Windows, and whether you want a desktop shortcut.",
+      "Run MDM-RT-Setup-1.1-x64.exe. It installs only for your user (to %LocalAppData%\\Programs\\MDM RT) and doesn't need admin. In the setup you pick your colour, and whether browsers hand downloads to MDM RT, whether it starts with Windows, and whether you want a desktop shortcut.",
       "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
       "To catch downloads from your browser, use Add Mister Download Manager to your browser in MDM RT. It lists Venetium first, and the setup already registers MDM RT for Venetium, Chrome, Edge, Brave and Firefox.",
       "For video downloads, MDM RT offers to download the official yt-dlp and FFmpeg the first time you need them.",
@@ -554,13 +603,13 @@
     "isImmersive": false,
     "links": [
       "https://github.com/hamed7ir/mdm-rt",
-      "https://github.com/hamed7ir/mdm-rt/releases/tag/0.5.2",
+      "https://github.com/hamed7ir/mdm-rt/releases/tag/v1.1",
       "https://github.com/anefzaoui/misterdownloadmanager",
       "https://github.com/yt-dlp/yt-dlp"
     ],
     "architecture": "x86-64",
     "installParameters": [],
-    "DownloadPath": "MDM-RT-Setup-0.5.2-x64.exe",
+    "DownloadPath": "MDM-RT-Setup-1.1-x64.exe",
     "fileType": "exe",
     "uninstallParameters": [],
     "isPortable": false,
@@ -568,11 +617,11 @@
       "10",
       "11"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/0.5.2/mdm-rt/branding/icons/mdm-rt-256.png",
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/v1.1/mdm-rt/branding/icons/mdm-rt-256.png",
     "screenshots": [
-      "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/0.5.2/mdm-rt/branding/poster-0.5.2.png"
+      "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/v1.1/mdm-rt/branding/poster-1.1.png"
     ],
-    "downloadUrl": "https://github.com/hamed7ir/mdm-rt/releases/download/0.5.2/MDM-RT-Setup-0.5.2-x64.exe",
+    "downloadUrl": "https://github.com/hamed7ir/mdm-rt/releases/download/v1.1/MDM-RT-Setup-1.1-x64.exe",
     "language": [
       "en-US",
       "af",
@@ -642,6 +691,7 @@
       "quz",
       "ro",
       "ru",
+      "si",
       "sk",
       "sl",
       "sq",
@@ -666,21 +716,21 @@
   {
     "id": "mdm-rt",
     "name": "MDM RT",
-    "version": "0.5.2",
+    "version": "1.1",
     "author": "hamed7ir",
     "uploader": "hamed7ir",
     "source": "hamed7ir",
     "category": "Utilities",
-    "description": "MDM RT is Mister Download Manager 0.5.2 for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial fork of Ahmed Nefzaoui's Mister Download Manager, and he doesn't make or support it. It downloads files, videos and torrents (magnet links too), resumes after a dropped connection, and has queues with a scheduler. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and it draws through ANGLE on Direct3D 9 or 11, so the Tegra 3 and Tegra 4 can show it. Menus work with a finger. Video downloads work on the tablet: the setup brings yt-dlp (on Kodi RT's ARM32 Python), QuickJS for YouTube and its own FFmpeg, which joins video and sound and makes MP3, FLAC or Opus. The browser extension works in Venetium, Chrome, Edge, Brave and Firefox. It has 7-Zip RT's dark look in Kodi RT purple, or another colour, and its own data folder and settings, so it never mixes with an official Mister Download Manager.",
-    "dateOriginal": "2026-11-25",
-    "dateSource": "2026-11-25",
-    "size": "47228416",
+    "description": "MDM RT is Mister Download Manager for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial fork of Ahmed Nefzaoui's Mister Download Manager, and he doesn't make or support it. From 1.1 on it has its own version numbers, and 1.1 has everything Mister Download Manager got up to 2026-11-26. It downloads files, videos and torrents (magnet links too), resumes after a dropped connection, and has queues with a scheduler. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from real Surface 2 sessions, and it draws through ANGLE on Direct3D 9 or 11, so the Tegra 3 and Tegra 4 can show it. Menus and press-and-hold work with a finger. Video downloads work on the tablet: the setup brings yt-dlp (on Kodi RT's ARM32 Python), QuickJS for YouTube, Mozilla's certificate list and its own FFmpeg, which joins video and sound and makes MP3, FLAC or Opus. When a site's bot check refuses it, it tries again with a connection made like a browser's. The browser extension works in Venetium, Chrome, Edge, Brave and Firefox. It has 7-Zip RT's dark look in Kodi RT purple, or another colour, and its own data folder and settings, so it never mixes with an official Mister Download Manager.",
+    "dateOriginal": "2026-11-28",
+    "dateSource": "2026-11-28",
+    "size": "52468224",
     "dependencies": [
       ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. MDM RT itself needs nothing else, and its video helpers are in the setup."
     ],
     "instructionSteps": [
       "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
-      "Run MDM-RT-Setup-0.5.2-arm32.exe. It installs only for your user (to %LocalAppData%\\Programs\\MDM RT) and doesn't need admin. In the setup you pick your colour, and whether browsers hand downloads to MDM RT, whether it starts with Windows, and whether you want a desktop shortcut.",
+      "Run MDM-RT-Setup-1.1-arm32.exe. It installs only for your user (to %LocalAppData%\\Programs\\MDM RT) and doesn't need admin. In the setup you pick your colour, and whether browsers hand downloads to MDM RT, whether it starts with Windows, and whether you want a desktop shortcut.",
       "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
       "To catch downloads from your browser, use Add Mister Download Manager to your browser in MDM RT. It lists Venetium first, and the setup already registers MDM RT for Venetium, Chrome, Edge, Brave and Firefox.",
       "YouTube links take a while on the tablet (a minute or more on a Surface RT), because yt-dlp does a lot of work on the tablet's CPU. Other sites are quicker. If YouTube needs a proxy on your network, put it in Options > Proxy / Socks, and MDM RT gives it to yt-dlp too.",
@@ -690,13 +740,13 @@
     "isImmersive": false,
     "links": [
       "https://github.com/hamed7ir/mdm-rt",
-      "https://github.com/hamed7ir/mdm-rt/releases/tag/0.5.2",
+      "https://github.com/hamed7ir/mdm-rt/releases/tag/v1.1",
       "https://github.com/anefzaoui/misterdownloadmanager",
       "https://github.com/yt-dlp/yt-dlp"
     ],
     "architecture": "arm32",
     "installParameters": [],
-    "DownloadPath": "MDM-RT-Setup-0.5.2-arm32.exe",
+    "DownloadPath": "MDM-RT-Setup-1.1-arm32.exe",
     "fileType": "exe",
     "uninstallParameters": [],
     "isPortable": false,
@@ -704,11 +754,11 @@
       "8.1",
       "10"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/0.5.2/mdm-rt/branding/icons/mdm-rt-256.png",
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/v1.1/mdm-rt/branding/icons/mdm-rt-256.png",
     "screenshots": [
-      "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/0.5.2/mdm-rt/branding/poster-0.5.2.png"
+      "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/v1.1/mdm-rt/branding/poster-1.1.png"
     ],
-    "downloadUrl": "https://github.com/hamed7ir/mdm-rt/releases/download/0.5.2/MDM-RT-Setup-0.5.2-arm32.exe",
+    "downloadUrl": "https://github.com/hamed7ir/mdm-rt/releases/download/v1.1/MDM-RT-Setup-1.1-arm32.exe",
     "language": [
       "en-US",
       "af",
@@ -778,6 +828,7 @@
       "quz",
       "ro",
       "ru",
+      "si",
       "sk",
       "sl",
       "sq",
@@ -796,6 +847,166 @@
       "vi",
       "zh-Hans",
       "zh-Hant"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "pdfcraft-rt",
+    "name": "PdfCraft RT",
+    "version": "0.22.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Productivity",
+    "description": "PdfCraft RT is PdfCraft 0.22.0, the PDF reader and editor by the ArtCraft team, built for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and the NEON code for drawing PDFs, zlib, JPEG and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. A PDF you open while it runs goes to the open window, on Windows RT 8.1 too. It has its own name and folders, so it never mixes with an official PdfCraft, and all of PdfCraft's languages are in. OCR and PdfCraft's extra fonts are not in this build: both are extra downloads, and OCR would be very slow on these tablets. This is the first release.",
+    "dateOriginal": "2026-11-28",
+    "dateSource": "2026-11-28",
+    "size": "53742080",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. PdfCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run PdfCraft-RT-Setup-0.22.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for PDF files, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Help > Check for updates finds a newer PdfCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/pdfcraft-rt",
+      "https://github.com/hamed7ir/pdfcraft-rt/releases/tag/0.22.0",
+      "https://github.com/storytold/pdfcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "PdfCraft-RT-Setup-0.22.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/pdfcraft-rt/refs/tags/0.22.0/assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png",
+    "screenshots": [],
+    "downloadUrl": "https://github.com/hamed7ir/pdfcraft-rt/releases/download/0.22.0/PdfCraft-RT-Setup-0.22.0-arm32.exe",
+    "language": [
+      "en-US",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "cs",
+      "pt-BR",
+      "de",
+      "es",
+      "fr",
+      "ru",
+      "kk",
+      "bg",
+      "te",
+      "hu",
+      "uk",
+      "it",
+      "ar",
+      "ckb",
+      "fa",
+      "pl",
+      "sl",
+      "bs",
+      "el",
+      "tr",
+      "lt",
+      "id",
+      "vi",
+      "fi",
+      "sq",
+      "th",
+      "ca",
+      "ro",
+      "lo",
+      "hi",
+      "ko",
+      "nb"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "photocraft-rt",
+    "name": "PhotoCraft RT",
+    "version": "0.23.1",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "PhotoCraft RT is PhotoCraft 0.23.1, the image editor by the ArtCraft team, built for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial build, and the ArtCraft team doesn't make or support it. The canvas draws on the GPU: these GPUs only give OpenGL ES 2.0, too little for PhotoCraft's own GPU canvas, so PhotoCraft RT has an OpenGL ES 2.0 canvas of its own. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and the NEON code for image scaling, colour management, zlib and JPEG is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and folders, so it never mixes with an official PhotoCraft, and all of PhotoCraft's languages are in. This is the first release.",
+    "dateOriginal": "2026-11-28",
+    "dateSource": "2026-11-28",
+    "size": "60529152",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. PhotoCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run PhotoCraft-RT-Setup-0.23.1-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for PNG, JPG, WebP, GIF, BMP, TIFF and PSD files, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "If something looks wrong on the canvas, set the rendering mode to CPU in Preferences > Performance. The CPU canvas is slower.",
+      "Help > Check for updates finds a newer PhotoCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/photocraft-rt",
+      "https://github.com/hamed7ir/photocraft-rt/releases/tag/0.23.1",
+      "https://github.com/storytold/photocraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "PhotoCraft-RT-Setup-0.23.1-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/photocraft-rt/refs/tags/0.23.1/assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png",
+    "screenshots": [],
+    "downloadUrl": "https://github.com/hamed7ir/photocraft-rt/releases/download/0.23.1/PhotoCraft-RT-Setup-0.23.1-arm32.exe",
+    "language": [
+      "en-US",
+      "ja",
+      "zh-Hans",
+      "zh-Hant",
+      "es",
+      "ru",
+      "uk",
+      "sr-Latn",
+      "bs",
+      "cs",
+      "fr",
+      "id",
+      "ko",
+      "pl",
+      "de",
+      "pt-BR",
+      "el",
+      "nl",
+      "it",
+      "hu",
+      "tr",
+      "az",
+      "vi",
+      "th",
+      "hi",
+      "ar",
+      "sv",
+      "fi",
+      "da",
+      "nb",
+      "he",
+      "ur",
+      "ro",
+      "ta",
+      "ka"
     ],
     "isTrial": false
   },
