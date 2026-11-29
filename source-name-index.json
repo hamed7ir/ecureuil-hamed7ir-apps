@@ -851,6 +851,109 @@
     "isTrial": false
   },
   {
+    "id": "npp-rt-x64",
+    "name": "Notepad++ RT (x64)",
+    "version": "8.9.9.1",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Development",
+    "description": "Notepad++ RT is my unofficial port of Don Ho's Notepad++ 8.9.9.1 to old ARM Windows tablets, and he doesn't make or support it. This is its x64 build, for PCs that want the RT look, also with PGO and ThinLTO. It has a dark mode in the RT colours (Kodi RT purple first), each with its own editor theme, or Notepad++'s classic light look. Its Plugins Admin shows upstream's own x64 plugin list, so every x64 plugin is there, and a plugin that crashes no longer closes Notepad++. It has its own name, window class and settings folder, so it can sit next to an official Notepad++. Notepad++'s translations are included. The ARM32 build for the Surface RT and Surface 2 is a separate entry.",
+    "dateOriginal": "2026-11-29",
+    "dateSource": "2026-11-29",
+    "size": "15044096",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows 8 and newer already have it, and on Windows 7 you may have to install it. Notepad++ RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows 7, the setup needs .NET Framework 4.0 or newer. Install it first if you don't have it.",
+      "Run Npp-RT-Setup-8.9.9.1-x64.exe. It installs only for your user and doesn't need admin. In the setup you pick the look (dark in an RT colour, or classic light), and whether you want Edit with Notepad++ RT in the Explorer menu, Open with for text files and a desktop shortcut.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "To change the look later, use Preferences > Dark Mode.",
+      "Once a day Notepad++ RT checks GitHub for a newer version. Update now downloads the new setup, checks its SHA-256 and runs it, and ? > Update Notepad++ checks right away. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/npp-rt",
+      "https://github.com/hamed7ir/npp-rt/releases/tag/8.9.9.1",
+      "https://github.com/notepad-plus-plus/notepad-plus-plus",
+      "https://notepad-plus-plus.org/"
+    ],
+    "architecture": "x86-64",
+    "installParameters": [],
+    "DownloadPath": "Npp-RT-Setup-8.9.9.1-x64.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "7",
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/npp-rt/refs/tags/8.9.9.1/npp-rt/branding/poster/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/npp-rt/refs/tags/8.9.9.1/npp-rt/branding/poster-8.9.9.1.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/npp-rt/releases/download/8.9.9.1/Npp-RT-Setup-8.9.9.1-x64.exe",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "npp-rt",
+    "name": "Notepad++ RT",
+    "version": "8.9.9.1",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Development",
+    "description": "Notepad++ RT is Notepad++ 8.9.9.1 for old ARM Windows tablets: the Surface RT and Surface 2 on Windows RT 8.1, and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial port of Don Ho's Notepad++, and he doesn't make or support it. Upstream only makes x86, x64 and ARM64 builds. It's a native ARM32 (Thumb-2) build with PGO and ThinLTO from a real run on a Surface 2. It has a dark mode in the RT colours (Kodi RT purple first), each with its own editor theme, or Notepad++'s classic light look. RT 8.1 and Windows 10 15035 have no dark mode API, so Notepad++ RT draws its menus, scroll bars, buttons, lists and tooltips itself. Press and hold opens the right-click menus. Plugins Admin has 152 ARM32 plugins built from their source, PythonScript included, and a plugin that crashes no longer closes Notepad++. It has its own name, window class and settings folder, so it never mixes with an official Notepad++. Notepad++'s translations are included.",
+    "dateOriginal": "2026-11-29",
+    "dateSource": "2026-11-29",
+    "size": "14400512",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. Notepad++ RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run Npp-RT-Setup-8.9.9.1-arm32.exe. It installs only for your user and doesn't need admin. In the setup you pick the look (dark in an RT colour, or classic light), and whether you want Edit with Notepad++ RT in the Explorer menu, Open with for text files and a desktop shortcut.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "To change the look later, use Preferences > Dark Mode.",
+      "Plugins Admin downloads the ARM32 plugins from GitHub and checks them by their SHA-256. With many plugins on, Notepad++ RT starts slower on the tablets.",
+      "NppVim starts with vim mode on, so letters are vim commands until you press i. Plugins > NppVim > Toggle Vim Mode turns it off.",
+      "Once a day Notepad++ RT checks GitHub for a newer version. Update now downloads the new setup, checks its SHA-256 and runs it, and ? > Update Notepad++ checks right away. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/npp-rt",
+      "https://github.com/hamed7ir/npp-rt/releases/tag/8.9.9.1",
+      "https://github.com/notepad-plus-plus/notepad-plus-plus",
+      "https://notepad-plus-plus.org/"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "Npp-RT-Setup-8.9.9.1-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/npp-rt/refs/tags/8.9.9.1/npp-rt/branding/poster/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/npp-rt/refs/tags/8.9.9.1/npp-rt/branding/poster-8.9.9.1.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/npp-rt/releases/download/8.9.9.1/Npp-RT-Setup-8.9.9.1-arm32.exe",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
     "id": "pdfcraft-rt",
     "name": "PdfCraft RT",
     "version": "0.22.0",
