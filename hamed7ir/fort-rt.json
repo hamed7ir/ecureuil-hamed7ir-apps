@@ -1,0 +1,49 @@
+{
+  "id": "fort-rt",
+  "name": "Fort Firewall RT",
+  "version": "3.21.2-pre1",
+  "author": "hamed7ir",
+  "uploader": "hamed7ir",
+  "source": "hamed7ir",
+  "category": "Utilities",
+  "description": "Fort Firewall RT is Fort Firewall 3.21.2 for the Surface RT and Surface 2, on Windows RT 8.1 and Windows 10 ARM32 (build 15035), with its own firewall driver built for 32-bit ARM. This is a pre-release: please test it and tell me what works and what doesn't. On a Surface 2 with Windows 10 ARM32 15035 the driver loads and filters, and programs show up in Fort when they go online. It's not tested on Windows RT 8.1 yet, and it can't run on ARM64 Windows, because its driver is built for 32-bit ARM. Fort works without Windows Firewall: it learns your programs, asks about new ones, and has rules per program, blocklists, speed limits and a connection log. Its driver is test-signed, so Secure Boot has to be off and test mode on. There is no installer yet: Ecureuil unzips it, and you start it as administrator. It has a dark theme with the RT colours, and its own name, services and settings, so it never mixes with an official Fort. This package is in English only. It's my unofficial build of Fort Firewall by Nodir Temirkhodjaev, so please report problems to me.",
+  "dateOriginal": "2026-11-28",
+  "dateSource": "2026-11-28",
+  "size": "12016135",
+  "dependencies": [
+    "Secure Boot off, for example with Yahallo or the Golden Key.",
+    "Test mode on, because the driver is test-signed and Windows loads it only in test mode."
+  ],
+  "instructionSteps": [
+    "Turn Secure Boot off first, for example with Yahallo or the Golden Key.",
+    "Turn test mode on: in an administrator command prompt run bcdedit /set {current} testsigning on, then reboot. It lets any test-signed driver load and shows Test Mode on the desktop. If BitLocker or device encryption is on, have your recovery key ready, or suspend it first. To undo it later, run bcdedit /set {current} testsigning off and reboot.",
+    "There is no installer yet: Ecureuil unzips Fort Firewall RT and adds a Start menu shortcut. Right-click the shortcut and choose Run as administrator. The first start copies the driver to C:\\Windows\\System32\\drivers and creates the fortfwrt service.",
+    "Fort sits in the tray. For the first 60 seconds it allows new programs by itself, then it asks about each new program with a small alert. Allow or block it there.",
+    "Fort keeps its settings and lists in its own folder (FortFirewallRT\\Data), and it blocks nothing while it's closed.",
+    "Before you update or uninstall it in Ecureuil, quit Fort from the tray and run cleanup.cmd as administrator. It removes Fort's firewall rules and the driver. cleanup.cmd is one folder above FortFirewall.exe (right-click the shortcut, Open file location). Ecureuil then deletes the folder, with Fort's settings.",
+    "To report a problem, run report.cmd (next to cleanup.cmd) as administrator and send the folder it makes, with a few words about what happened."
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/hamed7ir/fort-rt",
+    "https://github.com/hamed7ir/fort-rt/releases/tag/v3.21.2-pre1",
+    "https://github.com/tnodir/fort"
+  ],
+  "architecture": "arm32",
+  "installParameters": [],
+  "DownloadPath": "FortFirewallRT-3.21.2-pre1-arm32/FortFirewallRT/FortFirewall.exe",
+  "fileType": "zip",
+  "uninstallParameters": [],
+  "isPortable": true,
+  "compatibility": [
+    "8.1",
+    "10"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/fort-rt/refs/tags/v3.21.2-pre1/src/ui/icons/fort-96.png",
+  "screenshots": [],
+  "downloadUrl": "https://github.com/hamed7ir/fort-rt/releases/download/v3.21.2-pre1/FortFirewallRT-3.21.2-pre1-arm32.zip",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}

@@ -1,20 +1,20 @@
 {
   "id": "mdm-rt-x64",
   "name": "MDM RT (x64)",
-  "version": "0.5.2",
+  "version": "1.1",
   "author": "hamed7ir",
   "uploader": "hamed7ir",
   "source": "hamed7ir",
   "category": "Utilities",
-  "description": "MDM RT is my unofficial fork of Ahmed Nefzaoui's Mister Download Manager 0.5.2, made for old ARM Windows tablets, and he doesn't make or support it. This is its x64 build for 64-bit Windows 10 and 11, with ThinLTO. It downloads files, videos and torrents (magnet links too), resumes after a dropped connection, and has queues with a scheduler. For videos it gets the official yt-dlp and FFmpeg itself, like Mister Download Manager does. The browser extension works in Venetium, Chrome, Edge, Brave and Firefox. It has 7-Zip RT's dark look in Kodi RT purple, or another colour, and its own data folder and settings, so it can sit next to an official Mister Download Manager. The ARM32 build for the Surface RT and Surface 2 is a separate entry.",
-  "dateOriginal": "2026-11-25",
-  "dateSource": "2026-11-25",
-  "size": "21339648",
+  "description": "MDM RT is my unofficial fork of Ahmed Nefzaoui's Mister Download Manager, made for old ARM Windows tablets, and he doesn't make or support it. This is its x64 build for 64-bit Windows 10 and 11, with ThinLTO. From 1.1 on it has its own version numbers, and 1.1 has everything Mister Download Manager got up to 2026-11-26. It downloads files, videos and torrents (magnet links too), resumes after a dropped connection, and has queues with a scheduler. For videos it gets the official yt-dlp and FFmpeg itself, like Mister Download Manager does. The browser extension works in Venetium, Chrome, Edge, Brave and Firefox. It has 7-Zip RT's dark look in Kodi RT purple, or another colour, and its own data folder and settings, so it can sit next to an official Mister Download Manager. The ARM32 build for the Surface RT and Surface 2 is a separate entry.",
+  "dateOriginal": "2026-11-28",
+  "dateSource": "2026-11-28",
+  "size": "27944448",
   "dependencies": [
     ".NET Framework 4.0 or newer, only for the installer. Windows 10 and 11 already have it."
   ],
   "instructionSteps": [
-    "Run MDM-RT-Setup-0.5.2-x64.exe. It installs only for your user (to %LocalAppData%\\Programs\\MDM RT) and doesn't need admin. In the setup you pick your colour, and whether browsers hand downloads to MDM RT, whether it starts with Windows, and whether you want a desktop shortcut.",
+    "Run MDM-RT-Setup-1.1-x64.exe. It installs only for your user (to %LocalAppData%\\Programs\\MDM RT) and doesn't need admin. In the setup you pick your colour, and whether browsers hand downloads to MDM RT, whether it starts with Windows, and whether you want a desktop shortcut.",
     "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
     "To catch downloads from your browser, use Add Mister Download Manager to your browser in MDM RT. It lists Venetium first, and the setup already registers MDM RT for Venetium, Chrome, Edge, Brave and Firefox.",
     "For video downloads, MDM RT offers to download the official yt-dlp and FFmpeg the first time you need them.",
@@ -24,13 +24,13 @@
   "isImmersive": false,
   "links": [
     "https://github.com/hamed7ir/mdm-rt",
-    "https://github.com/hamed7ir/mdm-rt/releases/tag/0.5.2",
+    "https://github.com/hamed7ir/mdm-rt/releases/tag/v1.1",
     "https://github.com/anefzaoui/misterdownloadmanager",
     "https://github.com/yt-dlp/yt-dlp"
   ],
   "architecture": "x86-64",
   "installParameters": [],
-  "DownloadPath": "MDM-RT-Setup-0.5.2-x64.exe",
+  "DownloadPath": "MDM-RT-Setup-1.1-x64.exe",
   "fileType": "exe",
   "uninstallParameters": [],
   "isPortable": false,
@@ -38,11 +38,11 @@
     "10",
     "11"
   ],
-  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/0.5.2/mdm-rt/branding/icons/mdm-rt-256.png",
+  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/v1.1/mdm-rt/branding/icons/mdm-rt-256.png",
   "screenshots": [
-    "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/0.5.2/mdm-rt/branding/poster-0.5.2.png"
+    "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/v1.1/mdm-rt/branding/poster-1.1.png"
   ],
-  "downloadUrl": "https://github.com/hamed7ir/mdm-rt/releases/download/0.5.2/MDM-RT-Setup-0.5.2-x64.exe",
+  "downloadUrl": "https://github.com/hamed7ir/mdm-rt/releases/download/v1.1/MDM-RT-Setup-1.1-x64.exe",
   "language": [
     "en-US",
     "af",
@@ -112,6 +112,7 @@
     "quz",
     "ro",
     "ru",
+    "si",
     "sk",
     "sl",
     "sq",

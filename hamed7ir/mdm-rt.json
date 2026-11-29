@@ -1,21 +1,21 @@
 {
   "id": "mdm-rt",
   "name": "MDM RT",
-  "version": "0.5.2",
+  "version": "1.1",
   "author": "hamed7ir",
   "uploader": "hamed7ir",
   "source": "hamed7ir",
   "category": "Utilities",
-  "description": "MDM RT is Mister Download Manager 0.5.2 for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial fork of Ahmed Nefzaoui's Mister Download Manager, and he doesn't make or support it. It downloads files, videos and torrents (magnet links too), resumes after a dropped connection, and has queues with a scheduler. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and it draws through ANGLE on Direct3D 9 or 11, so the Tegra 3 and Tegra 4 can show it. Menus work with a finger. Video downloads work on the tablet: the setup brings yt-dlp (on Kodi RT's ARM32 Python), QuickJS for YouTube and its own FFmpeg, which joins video and sound and makes MP3, FLAC or Opus. The browser extension works in Venetium, Chrome, Edge, Brave and Firefox. It has 7-Zip RT's dark look in Kodi RT purple, or another colour, and its own data folder and settings, so it never mixes with an official Mister Download Manager.",
-  "dateOriginal": "2026-11-25",
-  "dateSource": "2026-11-25",
-  "size": "47228416",
+  "description": "MDM RT is Mister Download Manager for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial fork of Ahmed Nefzaoui's Mister Download Manager, and he doesn't make or support it. From 1.1 on it has its own version numbers, and 1.1 has everything Mister Download Manager got up to 2026-11-26. It downloads files, videos and torrents (magnet links too), resumes after a dropped connection, and has queues with a scheduler. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from real Surface 2 sessions, and it draws through ANGLE on Direct3D 9 or 11, so the Tegra 3 and Tegra 4 can show it. Menus and press-and-hold work with a finger. Video downloads work on the tablet: the setup brings yt-dlp (on Kodi RT's ARM32 Python), QuickJS for YouTube, Mozilla's certificate list and its own FFmpeg, which joins video and sound and makes MP3, FLAC or Opus. When a site's bot check refuses it, it tries again with a connection made like a browser's. The browser extension works in Venetium, Chrome, Edge, Brave and Firefox. It has 7-Zip RT's dark look in Kodi RT purple, or another colour, and its own data folder and settings, so it never mixes with an official Mister Download Manager.",
+  "dateOriginal": "2026-11-28",
+  "dateSource": "2026-11-28",
+  "size": "52468224",
   "dependencies": [
     ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. MDM RT itself needs nothing else, and its video helpers are in the setup."
   ],
   "instructionSteps": [
     "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
-    "Run MDM-RT-Setup-0.5.2-arm32.exe. It installs only for your user (to %LocalAppData%\\Programs\\MDM RT) and doesn't need admin. In the setup you pick your colour, and whether browsers hand downloads to MDM RT, whether it starts with Windows, and whether you want a desktop shortcut.",
+    "Run MDM-RT-Setup-1.1-arm32.exe. It installs only for your user (to %LocalAppData%\\Programs\\MDM RT) and doesn't need admin. In the setup you pick your colour, and whether browsers hand downloads to MDM RT, whether it starts with Windows, and whether you want a desktop shortcut.",
     "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
     "To catch downloads from your browser, use Add Mister Download Manager to your browser in MDM RT. It lists Venetium first, and the setup already registers MDM RT for Venetium, Chrome, Edge, Brave and Firefox.",
     "YouTube links take a while on the tablet (a minute or more on a Surface RT), because yt-dlp does a lot of work on the tablet's CPU. Other sites are quicker. If YouTube needs a proxy on your network, put it in Options > Proxy / Socks, and MDM RT gives it to yt-dlp too.",
@@ -25,13 +25,13 @@
   "isImmersive": false,
   "links": [
     "https://github.com/hamed7ir/mdm-rt",
-    "https://github.com/hamed7ir/mdm-rt/releases/tag/0.5.2",
+    "https://github.com/hamed7ir/mdm-rt/releases/tag/v1.1",
     "https://github.com/anefzaoui/misterdownloadmanager",
     "https://github.com/yt-dlp/yt-dlp"
   ],
   "architecture": "arm32",
   "installParameters": [],
-  "DownloadPath": "MDM-RT-Setup-0.5.2-arm32.exe",
+  "DownloadPath": "MDM-RT-Setup-1.1-arm32.exe",
   "fileType": "exe",
   "uninstallParameters": [],
   "isPortable": false,
@@ -39,11 +39,11 @@
     "8.1",
     "10"
   ],
-  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/0.5.2/mdm-rt/branding/icons/mdm-rt-256.png",
+  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/v1.1/mdm-rt/branding/icons/mdm-rt-256.png",
   "screenshots": [
-    "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/0.5.2/mdm-rt/branding/poster-0.5.2.png"
+    "https://raw.githubusercontent.com/hamed7ir/mdm-rt/refs/tags/v1.1/mdm-rt/branding/poster-1.1.png"
   ],
-  "downloadUrl": "https://github.com/hamed7ir/mdm-rt/releases/download/0.5.2/MDM-RT-Setup-0.5.2-arm32.exe",
+  "downloadUrl": "https://github.com/hamed7ir/mdm-rt/releases/download/v1.1/MDM-RT-Setup-1.1-arm32.exe",
   "language": [
     "en-US",
     "af",
@@ -113,6 +113,7 @@
     "quz",
     "ro",
     "ru",
+    "si",
     "sk",
     "sl",
     "sq",

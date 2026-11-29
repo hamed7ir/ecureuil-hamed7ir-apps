@@ -9,7 +9,7 @@ each app from its own GitHub release.
 
 ## What's in it
 
-11 apps, 18 entries. Some apps have more than one build, and every build is its own entry: Kodi RT has
+14 apps, 21 entries. Some apps have more than one build, and every build is its own entry: Kodi RT has
 an ARM32, an x64 and an x86 build, Venetium has two ARM32 builds (one for Windows 10, one for Windows RT)
 and an x86 build, and DroidFinestra, 7-Zip RT and MDM RT each have an ARM32 and an x64 build.
 
@@ -26,8 +26,11 @@ and an x86 build, and DroidFinestra, 7-Zip RT and MDM RT each have an ARM32 and 
 | [Kodi RT (x86)](https://github.com/hamed7ir/kodi-rt): the same port, x86 build | 1.1 | Multimedia | x86-32 | Windows 8.1 to 11 |
 | [7-Zip RT](https://github.com/hamed7ir/7zip-rt): file archiver, my fork of [7-Zip](https://7-zip.org/) | 26.06 | Utilities | arm32 | RT 8.1, Windows 10 ARM32 |
 | [7-Zip RT (x64)](https://github.com/hamed7ir/7zip-rt): the same fork, x64 build | 26.06 | Utilities | x86-64 | 64-bit Windows 7 to 11 |
-| [MDM RT](https://github.com/hamed7ir/mdm-rt): download manager for files, videos and torrents, my fork of [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) | 0.5.2 | Utilities | arm32 | RT 8.1, Windows 10 ARM32 |
-| [MDM RT (x64)](https://github.com/hamed7ir/mdm-rt): the same fork, x64 build | 0.5.2 | Utilities | x86-64 | 64-bit Windows 10 and 11 |
+| [MDM RT](https://github.com/hamed7ir/mdm-rt): download manager for files, videos and torrents, my fork of [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) | 1.1 | Utilities | arm32 | RT 8.1, Windows 10 ARM32 |
+| [MDM RT (x64)](https://github.com/hamed7ir/mdm-rt): the same fork, x64 build | 1.1 | Utilities | x86-64 | 64-bit Windows 10 and 11 |
+| [PhotoCraft RT](https://github.com/hamed7ir/photocraft-rt): image editor, my ARM32 build of [PhotoCraft](https://github.com/storytold/photocraft) | 0.23.1 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
+| [PdfCraft RT](https://github.com/hamed7ir/pdfcraft-rt): PDF reader and editor, my ARM32 build of [PdfCraft](https://github.com/storytold/pdfcraft) | 0.22.0 | Productivity | arm32 | RT 8.1, Windows 10 ARM32 |
+| [Fort Firewall RT](https://github.com/hamed7ir/fort-rt): firewall, my ARM32 build of [Fort Firewall](https://github.com/tnodir/fort), pre-release | 3.21.2-pre1 | Utilities | arm32 | Windows 10 ARM32 (build 15035), RT 8.1 (not tested yet) |
 | [DroidFinestra](https://github.com/hamed7ir/DroidFinestra): use your Android phone from Windows (scrcpy GUI) | 1.0.0 | Utilities | arm32 | RT 8.0, RT 8.1, Windows 10 ARM32 |
 | [DroidFinestra (x64)](https://github.com/hamed7ir/DroidFinestra): the same app, x64 build | 1.0.0 | Utilities | x86-64 | 64-bit Windows 10 and 11 |
 | [Xtreme Download Manager](https://github.com/hamed7ir/xdm): download manager, my fork of [subhra74/xdm](https://github.com/subhra74/xdm) | 8.0.29-rt1 | Utilities | arm32 | RT 8.0, RT 8.1, Windows 10 ARM32 |
@@ -38,7 +41,7 @@ and an x86 build, and DroidFinestra, 7-Zip RT and MDM RT each have an ARM32 and 
 .NET apps, so each of them is one entry, and Ecureuil shows it as compatible on any PC.
 
 If a project also has a portable zip, you find it on that project's release page. This list only has
-the installers.
+the installers, except for Fort Firewall RT, which has no installer yet: Ecureuil unzips it.
 
 ## How to add it in Ecureuil
 
@@ -77,6 +80,11 @@ Some of these apps need things that I can't put in the download:
   and FFmpeg), and only its installer uses .NET Framework 4.0, which Windows RT 8.1 and Windows 10 already
   have. YouTube links take a minute or more on a Surface RT, because yt-dlp does a lot of work on the
   tablet's CPU.
+- **PhotoCraft RT** and **PdfCraft RT** need nothing else either. Only their installers use .NET
+  Framework 4.0. Their own update check can't install updates on ARM32, so get new versions from Ecureuil.
+- **Fort Firewall RT** is a pre-release, and its driver is test-signed: it needs **Secure Boot off** and
+  **test mode** on. It has no installer yet, so you start it as administrator. Before you update or
+  uninstall it in Ecureuil, quit it and run its cleanup.cmd as administrator, or its driver stays behind.
 - **XDM** needs **WPF for ARM32**. It's Microsoft's, so I can't share it here.
 - **Varan** needs the **Microsoft Visual C++ 2015 or newer redistributable for ARM32**, and YouTube in
   Varan needs the vorapis extension.
@@ -103,8 +111,8 @@ requirement, or the wrong Windows versions.
 
 Open an issue in the **app's own repo** (linked in the table) if the app itself has a problem. For XDM,
 Lite XL and Varan, please don't report ARM32 problems to the original projects. They don't make ARM32
-builds. Kodi RT, 7-Zip RT and MDM RT are not official builds on any platform, so please report their
-problems to me, not to Team Kodi, Igor Pavlov or Ahmed Nefzaoui.
+builds. Kodi RT, 7-Zip RT, MDM RT, PhotoCraft RT, PdfCraft RT and Fort Firewall RT are not official
+builds on any platform, so please report their problems to me, not to the original projects.
 
 ## Credits
 
@@ -116,6 +124,8 @@ XDM is made by **Subhra Das Gupta**. Lite XL is made by the **Lite XL Team** and
 Varan is a fork of **Pale Moon** by Moonchild Productions, and they don't make or support it. Kodi RT is a
 fork of **Kodi** by Team Kodi, and they don't make or support it either. 7-Zip RT is a fork of **7-Zip**
 by Igor Pavlov, and he doesn't make or support it. MDM RT is a fork of **Mister Download Manager** by
-Ahmed Nefzaoui, and he doesn't make or support it. Venetium is built on
+Ahmed Nefzaoui, and he doesn't make or support it. PhotoCraft RT and PdfCraft RT are based on
+**PhotoCraft** and **PdfCraft** by the ArtCraft team, who don't make or support them. Fort Firewall RT is
+a fork of **Fort Firewall** by Nodir Temirkhodjaev. Venetium is built on
 **Supermium** and **ungoogled Chromium**. DroidFinestra starts **scrcpy** by Genymobile and
 doesn't change it. Each entry credits the original authors too.
