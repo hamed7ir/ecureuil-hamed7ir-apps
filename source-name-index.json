@@ -103,6 +103,73 @@
     "isTrial": false
   },
   {
+    "id": "cadcraft-rt",
+    "name": "CADCraft RT",
+    "version": "0.21.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Productivity",
+    "description": "CADCraft RT is a 2D CAD app for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on CADCraft 0.21.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. Its canvas draws on the CPU. It has its own name and settings folder, so it never mixes with an official CADCraft, and all of CADCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "44204544",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. CADCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run CADCraft-RT-Setup-0.21.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for DWG and DXF drawings, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer CADCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/cadcraft-rt-0.21.0",
+      "https://github.com/storytold/cadcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "CADCraft-RT-Setup-0.21.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/cadcraft-rt-0.21.0/rt/branding/poster/icons/cadcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/cadcraft-rt-0.21.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/cadcraft-rt-0.21.0/CADCraft-RT-Setup-0.21.0-arm32.exe",
+    "language": [
+      "en-US",
+      "pl",
+      "el",
+      "uk",
+      "pt-BR",
+      "de",
+      "es",
+      "cs",
+      "ru",
+      "fr",
+      "zh-Hans",
+      "it",
+      "ko",
+      "sv",
+      "ar",
+      "hu",
+      "tr",
+      "ka",
+      "bs",
+      "vi",
+      "ta"
+    ],
+    "isTrial": false
+  },
+  {
     "id": "csray",
     "name": "CS-Ray",
     "version": "2.0.0",
@@ -152,6 +219,116 @@
     "downloadUrl": "https://github.com/hamed7ir/CS-Ray/releases/download/v2.0.0/CS-Ray-Setup-2.0.0.exe",
     "language": [
       "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "deckcraft-rt",
+    "name": "DeckCraft RT",
+    "version": "0.20.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Productivity",
+    "description": "DeckCraft RT is a presentation app for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on DeckCraft 0.20.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and settings folder, so it never mixes with an official DeckCraft. Like DeckCraft itself, it's in English only. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "32769024",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. DeckCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run DeckCraft-RT-Setup-0.20.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for PPTX, PPT, PPSX, PPS, POTX and POT files, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer DeckCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/deckcraft-rt-0.20.0",
+      "https://github.com/storytold/deckcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "DeckCraft-RT-Setup-0.20.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/deckcraft-rt-0.20.0/rt/branding/poster/icons/deckcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/deckcraft-rt-0.20.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/deckcraft-rt-0.20.0/DeckCraft-RT-Setup-0.20.0-arm32.exe",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "designcraft-rt",
+    "name": "DesignCraft RT",
+    "version": "0.22.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Productivity",
+    "description": "DesignCraft RT is a page layout app for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on DesignCraft 0.22.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. Its pages draw on the CPU. It has its own name and settings folder, so it never mixes with an official DesignCraft, and all of DesignCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "62397440",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. DesignCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run DesignCraft-RT-Setup-0.22.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for DesignCraft and IDML documents, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer DesignCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/designcraft-rt-0.22.0",
+      "https://github.com/storytold/designcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "DesignCraft-RT-Setup-0.22.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/designcraft-rt-0.22.0/rt/branding/poster/icons/designcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/designcraft-rt-0.22.0/rt/branding/poster/shots/designcraft.jpg",
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/designcraft-rt-0.22.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/designcraft-rt-0.22.0/DesignCraft-RT-Setup-0.22.0-arm32.exe",
+    "language": [
+      "en-US",
+      "de",
+      "fr",
+      "es",
+      "ja",
+      "zh-Hans",
+      "ar",
+      "pt-BR",
+      "it",
+      "uk",
+      "ru",
+      "cs",
+      "pl",
+      "ka",
+      "hu",
+      "sv"
     ],
     "isTrial": false
   },
@@ -266,6 +443,204 @@
     "isTrial": false
   },
   {
+    "id": "effectcraft-rt",
+    "name": "EffectCraft RT",
+    "version": "0.26.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "EffectCraft RT is a motion graphics and visual effects app for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on EffectCraft 0.26.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. Frames are composited and rendered on the CPU. The SAM 2 Roto Brush model is not in this build, but the other Roto Brush engines are. It has its own name and settings folder, so it never mixes with an official EffectCraft, and all of EffectCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "80757248",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. EffectCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run EffectCraft-RT-Setup-0.26.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for EffectCraft projects, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer EffectCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/effectcraft-rt-0.26.0",
+      "https://github.com/storytold/effectcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "EffectCraft-RT-Setup-0.26.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/effectcraft-rt-0.26.0/rt/branding/poster/icons/effectcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/effectcraft-rt-0.26.0/rt/branding/poster/shots/effectcraft.jpg",
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/effectcraft-rt-0.26.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/effectcraft-rt-0.26.0/EffectCraft-RT-Setup-0.26.0-arm32.exe",
+    "language": [
+      "en-US",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "pl",
+      "pt-BR",
+      "sv",
+      "ru",
+      "uk",
+      "ka",
+      "ja",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "figcraft-rt",
+    "name": "FigCraft RT",
+    "version": "0.19.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "FigCraft RT is an interface design app for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on FigCraft 0.19.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. Its canvas draws on the CPU. It has its own name and settings folder, so it never mixes with an official FigCraft, and all of FigCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "52331520",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. FigCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run FigCraft-RT-Setup-0.19.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for FigCraft designs, SVG, Sketch, PNG and JPG files, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer FigCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/figcraft-rt-0.19.0",
+      "https://github.com/storytold/figcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "FigCraft-RT-Setup-0.19.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/figcraft-rt-0.19.0/rt/branding/poster/icons/figcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/figcraft-rt-0.19.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/figcraft-rt-0.19.0/FigCraft-RT-Setup-0.19.0-arm32.exe",
+    "language": [
+      "en-US",
+      "ar",
+      "bn",
+      "bs",
+      "cs",
+      "de",
+      "es",
+      "es-419",
+      "fi",
+      "fr",
+      "he",
+      "id",
+      "it",
+      "ja",
+      "ka",
+      "ko",
+      "nl",
+      "pl",
+      "pt-BR",
+      "ru",
+      "sv",
+      "ta",
+      "th",
+      "tr",
+      "vi",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "filmcraft-rt",
+    "name": "FilmCraft RT",
+    "version": "0.21.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "FilmCraft RT is a video editor for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on FilmCraft 0.21.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. Video is composited and exported on the CPU, and speech to text and the AI voices are not in this build: their models don't fit these tablets. It has its own name and settings folder, so it never mixes with an official FilmCraft, and all of FilmCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "47037440",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. FilmCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run FilmCraft-RT-Setup-0.21.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for FilmCraft projects, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer FilmCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/filmcraft-rt-0.21.0",
+      "https://github.com/storytold/filmcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "FilmCraft-RT-Setup-0.21.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/filmcraft-rt-0.21.0/rt/branding/poster/icons/filmcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/filmcraft-rt-0.21.0/rt/branding/poster/shots/filmcraft.jpg",
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/filmcraft-rt-0.21.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/filmcraft-rt-0.21.0/FilmCraft-RT-Setup-0.21.0-arm32.exe",
+    "language": [
+      "en-US",
+      "ja",
+      "es",
+      "pt-BR",
+      "uk",
+      "zh-Hans",
+      "de",
+      "ru",
+      "fr",
+      "id",
+      "ko",
+      "it",
+      "cs",
+      "pl",
+      "sv",
+      "tr",
+      "bs"
+    ],
+    "isTrial": false
+  },
+  {
     "id": "finestra",
     "name": "Finestra",
     "version": "2.0.2",
@@ -370,6 +745,71 @@
     "downloadUrl": "https://github.com/hamed7ir/fort-rt/releases/download/v3.21.2-pre1/FortFirewallRT-3.21.2-pre1-arm32.zip",
     "language": [
       "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "gridcraft-rt",
+    "name": "GridCraft RT",
+    "version": "0.20.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Productivity",
+    "description": "GridCraft RT is a spreadsheet app for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on GridCraft 0.20.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and settings folder, so it never mixes with an official GridCraft, and all of GridCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "28692992",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. GridCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run GridCraft-RT-Setup-0.20.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for XLSX, XLSM, XLSB, ODS, CSV and TSV files, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer GridCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/gridcraft-rt-0.20.0",
+      "https://github.com/storytold/gridcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "GridCraft-RT-Setup-0.20.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/gridcraft-rt-0.20.0/rt/branding/poster/icons/gridcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/gridcraft-rt-0.20.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/gridcraft-rt-0.20.0/GridCraft-RT-Setup-0.20.0-arm32.exe",
+    "language": [
+      "en-US",
+      "es",
+      "el",
+      "zh-Hans",
+      "ja",
+      "ko",
+      "ru",
+      "pt-BR",
+      "de",
+      "cs",
+      "fr",
+      "sr-Latn",
+      "pl",
+      "it",
+      "uk",
+      "vi",
+      "nl",
+      "ro",
+      "tr"
     ],
     "isTrial": false
   },
@@ -522,6 +962,71 @@
     "downloadUrl": "https://github.com/hamed7ir/kodi-rt/releases/download/v1.1/Kodi-RT-Setup-1.1-arm32.exe",
     "language": [
       "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "lightcraft-rt",
+    "name": "LightCraft RT",
+    "version": "0.22.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "LightCraft RT is a raw photo editor for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on LightCraft 0.22.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. Photos develop on the CPU, and the AI masks are not in this build: their model doesn't fit a 32-bit tablet. Edit in PhotoCraft finds PhotoCraft RT, if you have it. It has its own name and settings folder, so it never mixes with an official LightCraft, and all of LightCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "53561344",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. LightCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run LightCraft-RT-Setup-0.22.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for JPG, PNG, TIFF, HEIC, DNG and camera raw files (LightCraft RT adds them to its library), and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer LightCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/lightcraft-rt-0.22.0",
+      "https://github.com/storytold/lightcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "LightCraft-RT-Setup-0.22.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/lightcraft-rt-0.22.0/rt/branding/poster/icons/lightcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/lightcraft-rt-0.22.0/rt/branding/poster/shots/lightcraft.jpg",
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/lightcraft-rt-0.22.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/lightcraft-rt-0.22.0/LightCraft-RT-Setup-0.22.0-arm32.exe",
+    "language": [
+      "en-US",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "pt-BR",
+      "es",
+      "de",
+      "ru",
+      "fr",
+      "uk",
+      "pl",
+      "cs",
+      "it",
+      "ka",
+      "sv",
+      "fi",
+      "id",
+      "vi"
     ],
     "isTrial": false
   },
@@ -961,10 +1466,10 @@
     "uploader": "hamed7ir",
     "source": "hamed7ir",
     "category": "Productivity",
-    "description": "PdfCraft RT is PdfCraft 0.22.0, the PDF reader and editor by the ArtCraft team, built for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and the NEON code for drawing PDFs, zlib, JPEG and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. A PDF you open while it runs goes to the open window, on Windows RT 8.1 too. It has its own name and folders, so it never mixes with an official PdfCraft, and all of PdfCraft's languages are in. OCR and PdfCraft's extra fonts are not in this build: both are extra downloads, and OCR would be very slow on these tablets. This is the first release.",
-    "dateOriginal": "2026-11-28",
-    "dateSource": "2026-11-28",
-    "size": "53742080",
+    "description": "PdfCraft RT is a PDF reader and editor for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on PdfCraft 0.22.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and the NEON code for drawing PDFs, zlib, JPEG and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. A PDF you open while it runs goes to the open window, on Windows RT 8.1 too. It has its own name and folders, so it never mixes with an official PdfCraft, and all of PdfCraft's languages are in. OCR and PdfCraft's extra fonts are not in this build: both are extra downloads, and OCR would be very slow on these tablets. This release replaces the first 0.22.0 build. The app is the same, but its update check now looks at craft-rt, the repo of all my Craft RT apps, because the old pdfcraft-rt repo is gone.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "54852608",
     "dependencies": [
       ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. PdfCraft RT itself needs nothing else."
     ],
@@ -972,12 +1477,13 @@
       "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
       "Run PdfCraft-RT-Setup-0.22.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for PDF files, and an uninstall entry in Apps.",
       "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "If you installed the first PdfCraft RT 0.22.0 in November, Ecureuil shows this one as an update. Install it once: the first build looked for updates in the old pdfcraft-rt repo, which is gone.",
       "Help > Check for updates finds a newer PdfCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
     ],
     "isImmersive": false,
     "links": [
-      "https://github.com/hamed7ir/pdfcraft-rt",
-      "https://github.com/hamed7ir/pdfcraft-rt/releases/tag/0.22.0",
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/pdfcraft-rt-0.22.0",
       "https://github.com/storytold/pdfcraft"
     ],
     "architecture": "arm32",
@@ -990,9 +1496,11 @@
       "8.1",
       "10"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/pdfcraft-rt/refs/tags/0.22.0/assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png",
-    "screenshots": [],
-    "downloadUrl": "https://github.com/hamed7ir/pdfcraft-rt/releases/download/0.22.0/PdfCraft-RT-Setup-0.22.0-arm32.exe",
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/pdfcraft-rt-0.22.0/rt/branding/poster/icons/pdfcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/pdfcraft-rt-0.22.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/pdfcraft-rt-0.22.0/PdfCraft-RT-Setup-0.22.0-arm32.exe",
     "language": [
       "en-US",
       "ja",
@@ -1041,10 +1549,10 @@
     "uploader": "hamed7ir",
     "source": "hamed7ir",
     "category": "Multimedia",
-    "description": "PhotoCraft RT is PhotoCraft 0.23.1, the image editor by the ArtCraft team, built for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial build, and the ArtCraft team doesn't make or support it. The canvas draws on the GPU: these GPUs only give OpenGL ES 2.0, too little for PhotoCraft's own GPU canvas, so PhotoCraft RT has an OpenGL ES 2.0 canvas of its own. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and the NEON code for image scaling, colour management, zlib and JPEG is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and folders, so it never mixes with an official PhotoCraft, and all of PhotoCraft's languages are in. This is the first release.",
-    "dateOriginal": "2026-11-28",
-    "dateSource": "2026-11-28",
-    "size": "60529152",
+    "description": "PhotoCraft RT is an image editor for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on PhotoCraft 0.23.1 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. The canvas draws on the GPU: these GPUs only give OpenGL ES 2.0, too little for PhotoCraft's own GPU canvas, so PhotoCraft RT has an OpenGL ES 2.0 canvas of its own. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and the NEON code for image scaling, colour management, zlib and JPEG is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and folders, so it never mixes with an official PhotoCraft, and all of PhotoCraft's languages are in. This release replaces the first 0.23.1 build. The app is the same, but its update check now looks at craft-rt, the repo of all my Craft RT apps, because the old photocraft-rt repo is gone.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "64457728",
     "dependencies": [
       ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. PhotoCraft RT itself needs nothing else."
     ],
@@ -1053,12 +1561,13 @@
       "Run PhotoCraft-RT-Setup-0.23.1-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for PNG, JPG, WebP, GIF, BMP, TIFF and PSD files, and an uninstall entry in Apps.",
       "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
       "If something looks wrong on the canvas, set the rendering mode to CPU in Preferences > Performance. The CPU canvas is slower.",
+      "If you installed the first PhotoCraft RT 0.23.1 in November, Ecureuil shows this one as an update. Install it once: the first build looked for updates in the old photocraft-rt repo, which is gone.",
       "Help > Check for updates finds a newer PhotoCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
     ],
     "isImmersive": false,
     "links": [
-      "https://github.com/hamed7ir/photocraft-rt",
-      "https://github.com/hamed7ir/photocraft-rt/releases/tag/0.23.1",
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/photocraft-rt-0.23.1",
       "https://github.com/storytold/photocraft"
     ],
     "architecture": "arm32",
@@ -1071,9 +1580,11 @@
       "8.1",
       "10"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/photocraft-rt/refs/tags/0.23.1/assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png",
-    "screenshots": [],
-    "downloadUrl": "https://github.com/hamed7ir/photocraft-rt/releases/download/0.23.1/PhotoCraft-RT-Setup-0.23.1-arm32.exe",
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/photocraft-rt-0.23.1/rt/branding/poster/icons/photocraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/photocraft-rt-0.23.1/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/photocraft-rt-0.23.1/PhotoCraft-RT-Setup-0.23.1-arm32.exe",
     "language": [
       "en-US",
       "ja",
@@ -1110,6 +1621,57 @@
       "ro",
       "ta",
       "ka"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "soundcraft-rt",
+    "name": "SoundCraft RT",
+    "version": "0.21.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "SoundCraft RT is an audio editor for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on SoundCraft 0.21.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and settings folder, so it never mixes with an official SoundCraft, and all of SoundCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "22151680",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. SoundCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run SoundCraft-RT-Setup-0.21.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for SoundCraft sessions, WAV, AIFF, FLAC, MP3 and MIDI files, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer SoundCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/soundcraft-rt-0.21.0",
+      "https://github.com/storytold/soundcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "SoundCraft-RT-Setup-0.21.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/soundcraft-rt-0.21.0/rt/branding/poster/icons/soundcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/soundcraft-rt-0.21.0/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/soundcraft-rt-0.21.0/SoundCraft-RT-Setup-0.21.0-arm32.exe",
+    "language": [
+      "en-US",
+      "pt-BR",
+      "fr",
+      "es",
+      "zh-Hans"
     ],
     "isTrial": false
   },
@@ -1225,6 +1787,81 @@
     "downloadUrl": "https://github.com/hamed7ir/varan/releases/download/1.1/Varan-35.0.0-arm32-Setup.zip",
     "language": [
       "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "vectorcraft-rt",
+    "name": "VectorCraft RT",
+    "version": "0.24.1",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "VectorCraft RT is a vector drawing app for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on VectorCraft 0.24.1 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. Like VectorCraft's own builds, it draws its canvas on the CPU. It has its own name and settings folder, so it never mixes with an official VectorCraft, and all of VectorCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "77330944",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. VectorCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run VectorCraft-RT-Setup-0.24.1-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for VectorCraft, SVG and AI files, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer VectorCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/vectorcraft-rt-0.24.1",
+      "https://github.com/storytold/vectorcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "VectorCraft-RT-Setup-0.24.1-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/vectorcraft-rt-0.24.1/rt/branding/poster/icons/vectorcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/vectorcraft-rt-0.24.1/rt/branding/poster/shots/vectorcraft.jpg",
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/vectorcraft-rt-0.24.1/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/vectorcraft-rt-0.24.1/VectorCraft-RT-Setup-0.24.1-arm32.exe",
+    "language": [
+      "en-US",
+      "hi",
+      "el",
+      "ja",
+      "ko",
+      "vi",
+      "cs",
+      "bs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ka",
+      "ru",
+      "uk",
+      "bg",
+      "hu",
+      "pl",
+      "sv",
+      "pt-BR",
+      "zh-Hant",
+      "zh-Hans",
+      "nl",
+      "da",
+      "id",
+      "fi",
+      "tr",
+      "ca"
     ],
     "isTrial": false
   },
@@ -1537,6 +2174,81 @@
       "vi",
       "zh-CN",
       "zh-TW"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "wordcraft-rt",
+    "name": "WordCraft RT",
+    "version": "0.19.1",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Productivity",
+    "description": "WordCraft RT is a word processor for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on WordCraft 0.19.1 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and settings folder, so it never mixes with an official WordCraft, and all of WordCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+    "dateOriginal": "2026-12-02",
+    "dateSource": "2026-12-02",
+    "size": "51996672",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. WordCraft RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run WordCraft-RT-Setup-0.19.1-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for DOCX, DOCM, DOC, DOTX, DOTM, DOT, ODT, RTF, Markdown and text files, and an uninstall entry in Apps.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Its own update check finds a newer WordCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/craft-rt",
+      "https://github.com/hamed7ir/craft-rt/releases/tag/wordcraft-rt-0.19.1",
+      "https://github.com/storytold/wordcraft"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "WordCraft-RT-Setup-0.19.1-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/wordcraft-rt-0.19.1/rt/branding/poster/icons/wordcraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/wordcraft-rt-0.19.1/rt/branding/poster.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/wordcraft-rt-0.19.1/WordCraft-RT-Setup-0.19.1-arm32.exe",
+    "language": [
+      "en-US",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "uk",
+      "es",
+      "pt-BR",
+      "sr",
+      "sr-Latn",
+      "pl",
+      "cs",
+      "et",
+      "de",
+      "ru",
+      "tr",
+      "it",
+      "hu",
+      "fr",
+      "bg",
+      "vi",
+      "sv",
+      "hr",
+      "nl",
+      "da",
+      "ro",
+      "ar",
+      "sl",
+      "bs"
     ],
     "isTrial": false
   },
