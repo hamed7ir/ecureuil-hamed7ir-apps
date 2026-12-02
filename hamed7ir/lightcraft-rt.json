@@ -1,0 +1,65 @@
+{
+  "id": "lightcraft-rt",
+  "name": "LightCraft RT",
+  "version": "0.22.0",
+  "author": "hamed7ir",
+  "uploader": "hamed7ir",
+  "source": "hamed7ir",
+  "category": "Multimedia",
+  "description": "LightCraft RT is a raw photo editor for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on LightCraft 0.22.0 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. It's a native ARM32 (Thumb-2) build with ThinLTO, and the NEON code for zlib, JPEG, drawing and colour management is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. Photos develop on the CPU, and the AI masks are not in this build: their model doesn't fit a 32-bit tablet. Edit in PhotoCraft finds PhotoCraft RT, if you have it. It has its own name and settings folder, so it never mixes with an official LightCraft, and all of LightCraft's languages are in. I tested it on a Surface 2. This is the first release.",
+  "dateOriginal": "2026-12-02",
+  "dateSource": "2026-12-02",
+  "size": "53561344",
+  "dependencies": [
+    ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. LightCraft RT itself needs nothing else."
+  ],
+  "instructionSteps": [
+    "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+    "Run LightCraft-RT-Setup-0.22.0-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for JPG, PNG, TIFF, HEIC, DNG and camera raw files (LightCraft RT adds them to its library), and an uninstall entry in Apps.",
+    "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+    "Its own update check finds a newer LightCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/hamed7ir/craft-rt",
+    "https://github.com/hamed7ir/craft-rt/releases/tag/lightcraft-rt-0.22.0",
+    "https://github.com/storytold/lightcraft"
+  ],
+  "architecture": "arm32",
+  "installParameters": [],
+  "DownloadPath": "LightCraft-RT-Setup-0.22.0-arm32.exe",
+  "fileType": "exe",
+  "uninstallParameters": [],
+  "isPortable": false,
+  "compatibility": [
+    "8.1",
+    "10"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/lightcraft-rt-0.22.0/rt/branding/poster/icons/lightcraft.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/lightcraft-rt-0.22.0/rt/branding/poster/shots/lightcraft.jpg",
+    "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/lightcraft-rt-0.22.0/rt/branding/poster.png"
+  ],
+  "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/lightcraft-rt-0.22.0/LightCraft-RT-Setup-0.22.0-arm32.exe",
+  "language": [
+    "en-US",
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "pt-BR",
+    "es",
+    "de",
+    "ru",
+    "fr",
+    "uk",
+    "pl",
+    "cs",
+    "it",
+    "ka",
+    "sv",
+    "fi",
+    "id",
+    "vi"
+  ],
+  "isTrial": false
+}

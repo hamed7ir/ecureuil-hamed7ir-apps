@@ -9,10 +9,11 @@ each app from its own GitHub release.
 
 ## What's in it
 
-15 apps, 23 entries. Some apps have more than one build, and every build is its own entry: Kodi RT has
+26 apps, 34 entries. Some apps have more than one build, and every build is its own entry: Kodi RT has
 an ARM32, an x64 and an x86 build, Venetium has two ARM32 builds (one for Windows 10, one for Windows RT)
 and an x86 build, and DroidFinestra, 7-Zip RT, MDM RT and Notepad++ RT each have an ARM32 and an x64
-build.
+build. The 13 Craft RT apps all come from one repo, craft-rt, but each app has its own release and its
+own entry.
 
 | App | Version | Category | Architecture | Runs on |
 |---|---|---|---|---|
@@ -29,8 +30,19 @@ build.
 | [7-Zip RT (x64)](https://github.com/hamed7ir/7zip-rt): the same fork, x64 build | 26.06 | Utilities | x86-64 | 64-bit Windows 7 to 11 |
 | [MDM RT](https://github.com/hamed7ir/mdm-rt): download manager for files, videos and torrents, my fork of [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) | 1.1 | Utilities | arm32 | RT 8.1, Windows 10 ARM32 |
 | [MDM RT (x64)](https://github.com/hamed7ir/mdm-rt): the same fork, x64 build | 1.1 | Utilities | x86-64 | 64-bit Windows 10 and 11 |
-| [PhotoCraft RT](https://github.com/hamed7ir/photocraft-rt): image editor, my ARM32 build of [PhotoCraft](https://github.com/storytold/photocraft) | 0.23.1 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
-| [PdfCraft RT](https://github.com/hamed7ir/pdfcraft-rt): PDF reader and editor, my ARM32 build of [PdfCraft](https://github.com/storytold/pdfcraft) | 0.22.0 | Productivity | arm32 | RT 8.1, Windows 10 ARM32 |
+| [PhotoCraft RT](https://github.com/hamed7ir/craft-rt): image editor, my ARM32 build of [PhotoCraft](https://github.com/storytold/photocraft) | 0.23.1 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
+| [PdfCraft RT](https://github.com/hamed7ir/craft-rt): PDF reader and editor, my ARM32 build of [PdfCraft](https://github.com/storytold/pdfcraft) | 0.22.0 | Productivity | arm32 | RT 8.1, Windows 10 ARM32 |
+| [GridCraft RT](https://github.com/hamed7ir/craft-rt): spreadsheets, my ARM32 build of [GridCraft](https://github.com/storytold/gridcraft) | 0.20.0 | Productivity | arm32 | RT 8.1, Windows 10 ARM32 |
+| [WordCraft RT](https://github.com/hamed7ir/craft-rt): word processor, my ARM32 build of [WordCraft](https://github.com/storytold/wordcraft) | 0.19.1 | Productivity | arm32 | RT 8.1, Windows 10 ARM32 |
+| [DeckCraft RT](https://github.com/hamed7ir/craft-rt): presentations, my ARM32 build of [DeckCraft](https://github.com/storytold/deckcraft) | 0.20.0 | Productivity | arm32 | RT 8.1, Windows 10 ARM32 |
+| [VectorCraft RT](https://github.com/hamed7ir/craft-rt): vector drawing, my ARM32 build of [VectorCraft](https://github.com/storytold/vectorcraft) | 0.24.1 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
+| [SoundCraft RT](https://github.com/hamed7ir/craft-rt): audio editor, my ARM32 build of [SoundCraft](https://github.com/storytold/soundcraft) | 0.21.0 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
+| [DesignCraft RT](https://github.com/hamed7ir/craft-rt): page layout, my ARM32 build of [DesignCraft](https://github.com/storytold/designcraft) | 0.22.0 | Productivity | arm32 | RT 8.1, Windows 10 ARM32 |
+| [CADCraft RT](https://github.com/hamed7ir/craft-rt): 2D CAD, my ARM32 build of [CADCraft](https://github.com/storytold/cadcraft) | 0.21.0 | Productivity | arm32 | RT 8.1, Windows 10 ARM32 |
+| [LightCraft RT](https://github.com/hamed7ir/craft-rt): raw photo editor, my ARM32 build of [LightCraft](https://github.com/storytold/lightcraft) | 0.22.0 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
+| [FigCraft RT](https://github.com/hamed7ir/craft-rt): interface design, my ARM32 build of [FigCraft](https://github.com/storytold/figcraft) | 0.19.0 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
+| [FilmCraft RT](https://github.com/hamed7ir/craft-rt): video editor, my ARM32 build of [FilmCraft](https://github.com/storytold/filmcraft) | 0.21.0 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
+| [EffectCraft RT](https://github.com/hamed7ir/craft-rt): motion graphics and visual effects, my ARM32 build of [EffectCraft](https://github.com/storytold/effectcraft) | 0.26.0 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
 | [Fort Firewall RT](https://github.com/hamed7ir/fort-rt): firewall, my ARM32 build of [Fort Firewall](https://github.com/tnodir/fort), pre-release | 3.21.2-pre1 | Utilities | arm32 | Windows 10 ARM32 (build 15035), RT 8.1 (not tested yet) |
 | [Notepad++ RT](https://github.com/hamed7ir/npp-rt): text and code editor, my port of [Notepad++](https://notepad-plus-plus.org/) | 8.9.9.1 | Development | arm32 | RT 8.1, Windows 10 ARM32 |
 | [Notepad++ RT (x64)](https://github.com/hamed7ir/npp-rt): the same port, x64 build | 8.9.9.1 | Development | x86-64 | 64-bit Windows 7 to 11 |
@@ -83,8 +95,13 @@ Some of these apps need things that I can't put in the download:
   and FFmpeg), and only its installer uses .NET Framework 4.0, which Windows RT 8.1 and Windows 10 already
   have. YouTube links take a minute or more on a Surface RT, because yt-dlp does a lot of work on the
   tablet's CPU.
-- **PhotoCraft RT** and **PdfCraft RT** need nothing else either. Only their installers use .NET
-  Framework 4.0. Their own update check can't install updates on ARM32, so get new versions from Ecureuil.
+- **The Craft RT apps** (PdfCraft RT, PhotoCraft RT, GridCraft RT, WordCraft RT, DeckCraft RT,
+  VectorCraft RT, SoundCraft RT, DesignCraft RT, CADCraft RT, LightCraft RT, FigCraft RT, FilmCraft RT
+  and EffectCraft RT) need nothing else either. Only their installers use .NET Framework 4.0. Their own
+  update check can't install updates on ARM32, so get new versions from Ecureuil. I tested all 13 on a
+  Surface 2, and PdfCraft RT and PhotoCraft RT on a Surface RT too. If you installed PdfCraft RT or
+  PhotoCraft RT in November, install them once more when Ecureuil shows the update: those first builds
+  looked for updates in repos that are gone.
 - **Fort Firewall RT** is a pre-release, and its driver is test-signed: it needs **Secure Boot off** and
   **test mode** on. It has no installer yet, so you start it as administrator. Before you update or
   uninstall it in Ecureuil, quit it and run its cleanup.cmd as administrator, or its driver stays behind.
@@ -117,8 +134,8 @@ requirement, or the wrong Windows versions.
 
 Open an issue in the **app's own repo** (linked in the table) if the app itself has a problem. For XDM,
 Lite XL and Varan, please don't report ARM32 problems to the original projects. They don't make ARM32
-builds. Kodi RT, 7-Zip RT, MDM RT, PhotoCraft RT, PdfCraft RT, Fort Firewall RT and Notepad++ RT are not
-official builds on any platform, so please report their problems to me, not to the original projects.
+builds. Kodi RT, 7-Zip RT, MDM RT, the Craft RT apps, Fort Firewall RT and Notepad++ RT are not official
+builds on any platform, so please report their problems to me, not to the original projects.
 
 ## Credits
 
@@ -130,8 +147,10 @@ XDM is made by **Subhra Das Gupta**. Lite XL is made by the **Lite XL Team** and
 Varan is a fork of **Pale Moon** by Moonchild Productions, and they don't make or support it. Kodi RT is a
 fork of **Kodi** by Team Kodi, and they don't make or support it either. 7-Zip RT is a fork of **7-Zip**
 by Igor Pavlov, and he doesn't make or support it. MDM RT is a fork of **Mister Download Manager** by
-Ahmed Nefzaoui, and he doesn't make or support it. PhotoCraft RT and PdfCraft RT are based on
-**PhotoCraft** and **PdfCraft** by the ArtCraft team, who don't make or support them. Fort Firewall RT is
+Ahmed Nefzaoui, and he doesn't make or support it. The 13 Craft RT apps are based on **PdfCraft**,
+**PhotoCraft**, **GridCraft**, **WordCraft**, **DeckCraft**, **VectorCraft**, **SoundCraft**,
+**DesignCraft**, **CADCraft**, **LightCraft**, **FigCraft**, **FilmCraft** and **EffectCraft** by the
+ArtCraft team, who don't make or support them. Fort Firewall RT is
 a fork of **Fort Firewall** by Nodir Temirkhodjaev. Notepad++ RT is a port of **Notepad++** by Don Ho,
 and he doesn't make or support it. Venetium is built on
 **Supermium** and **ungoogled Chromium**. DroidFinestra starts **scrcpy** by Genymobile and

@@ -6,10 +6,10 @@
   "uploader": "hamed7ir",
   "source": "hamed7ir",
   "category": "Multimedia",
-  "description": "PhotoCraft RT is PhotoCraft 0.23.1, the image editor by the ArtCraft team, built for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's my unofficial build, and the ArtCraft team doesn't make or support it. The canvas draws on the GPU: these GPUs only give OpenGL ES 2.0, too little for PhotoCraft's own GPU canvas, so PhotoCraft RT has an OpenGL ES 2.0 canvas of its own. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and the NEON code for image scaling, colour management, zlib and JPEG is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and folders, so it never mixes with an official PhotoCraft, and all of PhotoCraft's languages are in. This is the first release.",
-  "dateOriginal": "2026-11-28",
-  "dateSource": "2026-11-28",
-  "size": "60529152",
+  "description": "PhotoCraft RT is an image editor for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both. It's based on PhotoCraft 0.23.1 by the ArtCraft team. It's my unofficial build, and the ArtCraft team doesn't make or support it. The canvas draws on the GPU: these GPUs only give OpenGL ES 2.0, too little for PhotoCraft's own GPU canvas, so PhotoCraft RT has an OpenGL ES 2.0 canvas of its own. It's a native ARM32 (Thumb-2) build with ThinLTO and PGO from a real Surface 2 session, and the NEON code for image scaling, colour management, zlib and JPEG is ported to 32-bit ARM. It draws through ANGLE on Direct3D 9, or on Direct3D 11 if that doesn't start. It has its own name and folders, so it never mixes with an official PhotoCraft, and all of PhotoCraft's languages are in. This release replaces the first 0.23.1 build. The app is the same, but its update check now looks at craft-rt, the repo of all my Craft RT apps, because the old photocraft-rt repo is gone.",
+  "dateOriginal": "2026-12-02",
+  "dateSource": "2026-12-02",
+  "size": "64457728",
   "dependencies": [
     ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. PhotoCraft RT itself needs nothing else."
   ],
@@ -18,12 +18,13 @@
     "Run PhotoCraft-RT-Setup-0.23.1-arm32.exe. It installs only for your user and doesn't need admin. You get a Start menu shortcut, Open with for PNG, JPG, WebP, GIF, BMP, TIFF and PSD files, and an uninstall entry in Apps.",
     "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
     "If something looks wrong on the canvas, set the rendering mode to CPU in Preferences > Performance. The CPU canvas is slower.",
+    "If you installed the first PhotoCraft RT 0.23.1 in November, Ecureuil shows this one as an update. Install it once: the first build looked for updates in the old photocraft-rt repo, which is gone.",
     "Help > Check for updates finds a newer PhotoCraft RT, but it can't install it on ARM32. Get the new version from Ecureuil or from the releases page. A newer setup updates in place and keeps your settings."
   ],
   "isImmersive": false,
   "links": [
-    "https://github.com/hamed7ir/photocraft-rt",
-    "https://github.com/hamed7ir/photocraft-rt/releases/tag/0.23.1",
+    "https://github.com/hamed7ir/craft-rt",
+    "https://github.com/hamed7ir/craft-rt/releases/tag/photocraft-rt-0.23.1",
     "https://github.com/storytold/photocraft"
   ],
   "architecture": "arm32",
@@ -36,9 +37,11 @@
     "8.1",
     "10"
   ],
-  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/photocraft-rt/refs/tags/0.23.1/assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png",
-  "screenshots": [],
-  "downloadUrl": "https://github.com/hamed7ir/photocraft-rt/releases/download/0.23.1/PhotoCraft-RT-Setup-0.23.1-arm32.exe",
+  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/photocraft-rt-0.23.1/rt/branding/poster/icons/photocraft.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/hamed7ir/craft-rt/refs/tags/photocraft-rt-0.23.1/rt/branding/poster.png"
+  ],
+  "downloadUrl": "https://github.com/hamed7ir/craft-rt/releases/download/photocraft-rt-0.23.1/PhotoCraft-RT-Setup-0.23.1-arm32.exe",
   "language": [
     "en-US",
     "ja",
