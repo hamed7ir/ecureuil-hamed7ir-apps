@@ -1,0 +1,48 @@
+{
+  "id": "vlc-rt-x64",
+  "name": "VLC media player RT (x64)",
+  "version": "3.0.24",
+  "author": "hamed7ir",
+  "uploader": "hamed7ir",
+  "source": "hamed7ir",
+  "category": "Multimedia",
+  "description": "VLC media player RT is my unofficial port of VideoLAN's VLC 3.0.24 to old ARM Windows tablets, and they don't make or support it. This is its x64 build for 64-bit Windows 8.1, 10 and 11, for PCs that want the RT look, also with PGO and ThinLTO. It has every plugin the official 64-bit build has, 349 of them, and it decodes video on the GPU through Direct3D 11, like the official VLC. It has the RT look, dark in Kodi RT purple or another colour, or VLC's classic look. VLC's translations are included. The ARM32 build for the Surface RT and Surface 2 is a separate entry.",
+  "dateOriginal": "2026-12-04",
+  "dateSource": "2026-12-04",
+  "size": "58245120",
+  "dependencies": [
+    ".NET Framework 4.0 or newer, only for the installer. Windows 8.1 and newer already have it. VLC media player RT itself needs nothing else."
+  ],
+  "instructionSteps": [
+    "Run VLC-RT-Setup-3.0.24-x64.exe. It installs only for your user and doesn't need admin. In the setup you pick the look, and whether you want Play with VLC media player RT in the Explorer menu, Open with for video, audio and playlist files, and a desktop shortcut. Your default apps stay.",
+    "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+    "To change the look later, use Tools > Preferences > Interface > Look. The language is in Tools > Preferences > Interface > Menus language.",
+    "VLC's own update check is off. New versions come from Ecureuil or the releases page, and a newer setup updates in place and keeps your settings."
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/hamed7ir/vlc-rt",
+    "https://github.com/hamed7ir/vlc-rt/releases/tag/v3.0.24",
+    "https://www.videolan.org/vlc/"
+  ],
+  "architecture": "x86-64",
+  "installParameters": [],
+  "DownloadPath": "VLC-RT-Setup-3.0.24-x64.exe",
+  "fileType": "exe",
+  "uninstallParameters": [],
+  "isPortable": false,
+  "compatibility": [
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/vlc-rt/refs/tags/v3.0.24/branding/poster/icon.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/hamed7ir/vlc-rt/refs/tags/v3.0.24/branding/poster-3.0.24.png"
+  ],
+  "downloadUrl": "https://github.com/hamed7ir/vlc-rt/releases/download/v3.0.24/VLC-RT-Setup-3.0.24-x64.exe",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}

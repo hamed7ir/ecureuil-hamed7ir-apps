@@ -9,11 +9,11 @@ each app from its own GitHub release.
 
 ## What's in it
 
-26 apps, 34 entries. Some apps have more than one build, and every build is its own entry: Kodi RT has
+29 apps, 38 entries. Some apps have more than one build, and every build is its own entry: Kodi RT has
 an ARM32, an x64 and an x86 build, Venetium has two ARM32 builds (one for Windows 10, one for Windows RT)
-and an x86 build, and DroidFinestra, 7-Zip RT, MDM RT and Notepad++ RT each have an ARM32 and an x64
-build. The 13 Craft RT apps all come from one repo, craft-rt, but each app has its own release and its
-own entry.
+and an x86 build, and DroidFinestra, 7-Zip RT, MDM RT, Notepad++ RT and VLC media player RT each have an
+ARM32 and an x64 build. The 13 Craft RT apps all come from one repo, craft-rt, but each app has its own
+release and its own entry.
 
 | App | Version | Category | Architecture | Runs on |
 |---|---|---|---|---|
@@ -46,6 +46,10 @@ own entry.
 | [Fort Firewall RT](https://github.com/hamed7ir/fort-rt): firewall, my ARM32 build of [Fort Firewall](https://github.com/tnodir/fort), pre-release | 3.21.2-pre1 | Utilities | arm32 | Windows 10 ARM32 (build 15035), RT 8.1 (not tested yet) |
 | [Notepad++ RT](https://github.com/hamed7ir/npp-rt): text and code editor, my port of [Notepad++](https://notepad-plus-plus.org/) | 8.9.9.1 | Development | arm32 | RT 8.1, Windows 10 ARM32 |
 | [Notepad++ RT (x64)](https://github.com/hamed7ir/npp-rt): the same port, x64 build | 8.9.9.1 | Development | x86-64 | 64-bit Windows 7 to 11 |
+| [Flameshot RT](https://github.com/hamed7ir/flameshot-rt): screenshots and screen recording, my fork of [Flameshot](https://flameshot.org/) | 15.0.0 | Utilities | arm32 | RT 8.1, Windows 10 ARM32 |
+| [VLC media player RT](https://github.com/hamed7ir/vlc-rt): media player, my port of [VLC](https://www.videolan.org/vlc/) | 3.0.24 | Multimedia | arm32 | RT 8.1, Windows 10 ARM32 |
+| [VLC media player RT (x64)](https://github.com/hamed7ir/vlc-rt): the same port, x64 build | 3.0.24 | Multimedia | x86-64 | 64-bit Windows 8.1 to 11 |
+| [Moonlight RT](https://github.com/hamed7ir/moonlight-rt): game and desktop streaming from your PC, my port of [Moonlight](https://moonlight-stream.org/) | 6.2.0-rt1 | Utilities | arm32 | RT 8.1, Windows 10 ARM32 |
 | [DroidFinestra](https://github.com/hamed7ir/DroidFinestra): use your Android phone from Windows (scrcpy GUI) | 1.0.0 | Utilities | arm32 | RT 8.0, RT 8.1, Windows 10 ARM32 |
 | [DroidFinestra (x64)](https://github.com/hamed7ir/DroidFinestra): the same app, x64 build | 1.0.0 | Utilities | x86-64 | 64-bit Windows 10 and 11 |
 | [Xtreme Download Manager](https://github.com/hamed7ir/xdm): download manager, my fork of [subhra74/xdm](https://github.com/subhra74/xdm) | 8.0.29-rt1 | Utilities | arm32 | RT 8.0, RT 8.1, Windows 10 ARM32 |
@@ -108,6 +112,10 @@ Some of these apps need things that I can't put in the download:
 - **Notepad++ RT** needs nothing else either. Only its installer uses .NET Framework 4.0, which Windows RT
   8.1 and Windows 8 and newer already have. On Windows 7 you may have to install it for the x64 build.
   With many plugins on, it starts slower on the tablets.
+- **Flameshot RT**, **VLC media player RT** and **Moonlight RT** need nothing else either. Only their
+  installers use .NET Framework 4.0, which Windows RT 8.1 and Windows 10 already have.
+- **Moonlight RT** needs a PC running Sunshine, Apollo or GeForce Experience to stream from. Touch, mouse and
+  gamepads aren't tested yet.
 - **XDM** needs **WPF for ARM32**. It's Microsoft's, so I can't share it here.
 - **Varan** needs the **Microsoft Visual C++ 2015 or newer redistributable for ARM32**, and YouTube in
   Varan needs the vorapis extension.
@@ -134,8 +142,9 @@ requirement, or the wrong Windows versions.
 
 Open an issue in the **app's own repo** (linked in the table) if the app itself has a problem. For XDM,
 Lite XL and Varan, please don't report ARM32 problems to the original projects. They don't make ARM32
-builds. Kodi RT, 7-Zip RT, MDM RT, the Craft RT apps, Fort Firewall RT and Notepad++ RT are not official
-builds on any platform, so please report their problems to me, not to the original projects.
+builds. Kodi RT, 7-Zip RT, MDM RT, the Craft RT apps, Fort Firewall RT, Notepad++ RT, Flameshot RT, VLC
+media player RT and Moonlight RT are not official builds on any platform, so please report their problems
+to me, not to the original projects.
 
 ## Credits
 
@@ -152,6 +161,8 @@ Ahmed Nefzaoui, and he doesn't make or support it. The 13 Craft RT apps are base
 **DesignCraft**, **CADCraft**, **LightCraft**, **FigCraft**, **FilmCraft** and **EffectCraft** by the
 ArtCraft team, who don't make or support them. Fort Firewall RT is
 a fork of **Fort Firewall** by Nodir Temirkhodjaev. Notepad++ RT is a port of **Notepad++** by Don Ho,
-and he doesn't make or support it. Venetium is built on
+and he doesn't make or support it. Flameshot RT is a fork of **Flameshot** by the Flameshot developers,
+VLC media player RT a port of **VLC** by VideoLAN, and Moonlight RT a port of **Moonlight** by the
+Moonlight team; none of them make or support these builds. Venetium is built on
 **Supermium** and **ungoogled Chromium**. DroidFinestra starts **scrcpy** by Genymobile and
 doesn't change it. Each entry credits the original authors too.

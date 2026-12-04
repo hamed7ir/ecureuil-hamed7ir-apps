@@ -1,0 +1,48 @@
+{
+  "id": "vlc-rt",
+  "name": "VLC media player RT",
+  "version": "3.0.24",
+  "author": "hamed7ir",
+  "uploader": "hamed7ir",
+  "source": "hamed7ir",
+  "category": "Multimedia",
+  "description": "VLC media player RT is VLC 3.0.24 for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows RT 8.1 or Windows 10 ARM32, with one file for both. It's my unofficial port of VideoLAN's VLC, and they don't make or support it. Upstream only makes x86, x64 and ARM64 builds. It's a native ARM32 (Thumb-2) build with PGO and ThinLTO: VLC, FFmpeg and Qt were profiled together on a real Surface 2. It has every plugin the official Windows build has, 345 of them, and FFmpeg 9. With NEON code for 10-bit HEVC, 1080p Main10 plays on a Surface 2. H.264 decodes on the GPU through Direct3D 9, and HEVC and VP9 decode in software. It has the RT look, dark in Kodi RT purple or another colour with slightly bigger controls for touch, or VLC's classic look. VLC's translations are included. I tested it on a Surface RT with RT 8.1 and on a Surface 2.",
+  "dateOriginal": "2026-12-04",
+  "dateSource": "2026-12-04",
+  "size": "53490688",
+  "dependencies": [
+    ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. VLC media player RT itself needs nothing else."
+  ],
+  "instructionSteps": [
+    "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+    "Run VLC-RT-Setup-3.0.24-arm32.exe. It installs only for your user and doesn't need admin. In the setup you pick the look, and whether you want Play with VLC media player RT in the Explorer menu, Open with for video, audio and playlist files, and a desktop shortcut. Your default apps stay.",
+    "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+    "To change the look later, use Tools > Preferences > Interface > Look. The language is in Tools > Preferences > Interface > Menus language.",
+    "VLC's own update check is off. New versions come from Ecureuil or the releases page, and a newer setup updates in place and keeps your settings."
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/hamed7ir/vlc-rt",
+    "https://github.com/hamed7ir/vlc-rt/releases/tag/v3.0.24",
+    "https://www.videolan.org/vlc/"
+  ],
+  "architecture": "arm32",
+  "installParameters": [],
+  "DownloadPath": "VLC-RT-Setup-3.0.24-arm32.exe",
+  "fileType": "exe",
+  "uninstallParameters": [],
+  "isPortable": false,
+  "compatibility": [
+    "8.1",
+    "10"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/hamed7ir/vlc-rt/refs/tags/v3.0.24/branding/poster/icon.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/hamed7ir/vlc-rt/refs/tags/v3.0.24/branding/poster-3.0.24.png"
+  ],
+  "downloadUrl": "https://github.com/hamed7ir/vlc-rt/releases/download/v3.0.24/VLC-RT-Setup-3.0.24-arm32.exe",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
