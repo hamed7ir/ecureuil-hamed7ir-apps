@@ -700,6 +700,105 @@
     "isTrial": false
   },
   {
+    "id": "flameshot-rt",
+    "name": "Flameshot RT",
+    "version": "15.0.0",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Utilities",
+    "description": "Flameshot RT is Flameshot 15 for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows 10 ARM32, with one file for both, and with a screen recorder added. It's my unofficial fork, and the Flameshot developers don't make or support it. It has all of Flameshot 15: select an area, draw on it with arrows, boxes, numbers, a marker, text or blur, then copy, save or pin it. The recorder takes an area or the full screen to MP4 or GIF, with the speakers and the microphone, and uses the tablet's hardware H.264 encoder when there is one. Its own FFmpeg copies only the parts of the screen that changed, so full screen at 1080p holds 15 fps on a Surface 2. It's dark in eight colours (Kodi RT purple first) or in Flameshot's own look, and its menus and buttons are bigger for fingers. It has its own settings, so it never mixes with an official Flameshot, and all of Flameshot's languages are in.",
+    "dateOriginal": "2026-12-04",
+    "dateSource": "2026-12-04",
+    "size": "14755328",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. Flameshot RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run Flameshot-RT-Setup-15.0.0-arm32.exe. It installs only for your user and doesn't need admin. In the setup you pick the look, and whether Flameshot RT starts with Windows and gets a desktop shortcut.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "Flameshot RT waits in the tray. Its tray menu takes screenshots, and Record Screen Area or Record Full Screen start a recording. Win+Shift+R starts and stops a recording too, and the Start menu has Record screen. A small bar shows the time and lets you pause, stop or cancel.",
+      "To change the look later, use Configuration > Interface.",
+      "If a recording fails, %AppData%\\flameshot-rt\\recording-log.txt says why.",
+      "A newer setup updates an installed Flameshot RT in place."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/flameshot-rt",
+      "https://github.com/hamed7ir/flameshot-rt/releases/tag/v15.0.0-rt1",
+      "https://github.com/flameshot-org/flameshot",
+      "https://flameshot.org/"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "Flameshot-RT-Setup-15.0.0-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/flameshot-rt/refs/tags/v15.0.0-rt1/flameshot-rt/branding/icons/flameshot-rt-purple-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/flameshot-rt/refs/tags/v15.0.0-rt1/flameshot-rt/branding/poster-15.0.0.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/flameshot-rt/releases/download/v15.0.0-rt1/Flameshot-RT-Setup-15.0.0-arm32.exe",
+    "language": [
+      "en-US",
+      "ar",
+      "ars",
+      "bg",
+      "ca",
+      "cs",
+      "da",
+      "de-DE",
+      "el",
+      "es",
+      "et",
+      "eu",
+      "fa",
+      "fi",
+      "fr",
+      "ga",
+      "gl",
+      "grc",
+      "he",
+      "hu",
+      "id",
+      "it-IT",
+      "ja",
+      "ka",
+      "km",
+      "ko",
+      "nb-NO",
+      "nl",
+      "nl-NL",
+      "peo",
+      "pl",
+      "pt",
+      "pt-BR",
+      "ro",
+      "ru",
+      "sk",
+      "sl",
+      "sr-SP",
+      "sv-SE",
+      "sw",
+      "ta",
+      "th",
+      "tk",
+      "tr",
+      "uk",
+      "vi",
+      "zh-CN",
+      "zh-HK",
+      "zh-TW"
+    ],
+    "isTrial": false
+  },
+  {
     "id": "fort-rt",
     "name": "Fort Firewall RT",
     "version": "3.21.2-pre1",
@@ -1352,6 +1451,58 @@
       "vi",
       "zh-Hans",
       "zh-Hant"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "moonlight-rt",
+    "name": "Moonlight RT",
+    "version": "6.2.0-rt1",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Utilities",
+    "description": "Moonlight RT is Moonlight 6.2.0 (moonlight-qt) for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows RT 8.1 or Windows 10 ARM32, with one file for both. It streams games and the desktop from your PC (Sunshine, Apollo or GeForce Experience) to the tablet. It's my unofficial port, and the Moonlight team doesn't make or support it. It's a native ARM32 (Thumb-2) build with PGO and ThinLTO, profiled on a real Surface 2. 1080p60 H.264 decodes on the Tegra GPU through Direct3D 9, at about 6 ms per frame on both tablets. The Tegra chips have no HEVC or AV1 decoder, so Moonlight asks the PC for H.264 by itself. It has the RT look, in Kodi RT purple or another colour with slightly bigger controls for touch, or Moonlight's classic look. I tested it on a Surface RT and a Surface 2 against Apollo: pairing, 1080p60 streaming, sound and the keyboard work. Touch, mouse and gamepads aren't tested yet.",
+    "dateOriginal": "2026-12-04",
+    "dateSource": "2026-12-04",
+    "size": "26236416",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. Moonlight RT itself needs nothing else.",
+      "A PC running Sunshine, Apollo or GeForce Experience to stream from."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run Moonlight-RT-Setup-6.2.0-rt1-arm32.exe. It installs only for your user and doesn't need admin. In the setup you pick the look, and whether you want a desktop shortcut.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "To end a stream, press Ctrl+Alt+Shift+Q on a keyboard, or Start+Select+L1+R1 on a gamepad. There is no touch gesture for it yet.",
+      "If the sound also plays on the PC, turn on Mute host PC speakers while streaming in Moonlight's audio settings.",
+      "To change the look later, use Settings > UI Settings > Look, then restart Moonlight.",
+      "Moonlight RT's update check looks at its own releases. A newer setup updates in place, and your settings and paired PCs stay, also after an uninstall."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/moonlight-rt",
+      "https://github.com/hamed7ir/moonlight-rt/releases/tag/v6.2.0-rt1",
+      "https://github.com/moonlight-stream/moonlight-qt",
+      "https://moonlight-stream.org/"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "Moonlight-RT-Setup-6.2.0-rt1-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/moonlight-rt/refs/tags/v6.2.0-rt1/branding/poster/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/moonlight-rt/refs/tags/v6.2.0-rt1/branding/poster-6.2.0.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/moonlight-rt/releases/download/v6.2.0-rt1/Moonlight-RT-Setup-6.2.0-rt1-arm32.exe",
+    "language": [
+      "en-US"
     ],
     "isTrial": false
   },
@@ -2174,6 +2325,102 @@
       "vi",
       "zh-CN",
       "zh-TW"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "vlc-rt-x64",
+    "name": "VLC media player RT (x64)",
+    "version": "3.0.24",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "VLC media player RT is my unofficial port of VideoLAN's VLC 3.0.24 to old ARM Windows tablets, and they don't make or support it. This is its x64 build for 64-bit Windows 8.1, 10 and 11, for PCs that want the RT look, also with PGO and ThinLTO. It has every plugin the official 64-bit build has, 349 of them, and it decodes video on the GPU through Direct3D 11, like the official VLC. It has the RT look, dark in Kodi RT purple or another colour, or VLC's classic look. VLC's translations are included. The ARM32 build for the Surface RT and Surface 2 is a separate entry.",
+    "dateOriginal": "2026-12-04",
+    "dateSource": "2026-12-04",
+    "size": "58245120",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows 8.1 and newer already have it. VLC media player RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "Run VLC-RT-Setup-3.0.24-x64.exe. It installs only for your user and doesn't need admin. In the setup you pick the look, and whether you want Play with VLC media player RT in the Explorer menu, Open with for video, audio and playlist files, and a desktop shortcut. Your default apps stay.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "To change the look later, use Tools > Preferences > Interface > Look. The language is in Tools > Preferences > Interface > Menus language.",
+      "VLC's own update check is off. New versions come from Ecureuil or the releases page, and a newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/vlc-rt",
+      "https://github.com/hamed7ir/vlc-rt/releases/tag/v3.0.24",
+      "https://www.videolan.org/vlc/"
+    ],
+    "architecture": "x86-64",
+    "installParameters": [],
+    "DownloadPath": "VLC-RT-Setup-3.0.24-x64.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/vlc-rt/refs/tags/v3.0.24/branding/poster/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/vlc-rt/refs/tags/v3.0.24/branding/poster-3.0.24.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/vlc-rt/releases/download/v3.0.24/VLC-RT-Setup-3.0.24-x64.exe",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "vlc-rt",
+    "name": "VLC media player RT",
+    "version": "3.0.24",
+    "author": "hamed7ir",
+    "uploader": "hamed7ir",
+    "source": "hamed7ir",
+    "category": "Multimedia",
+    "description": "VLC media player RT is VLC 3.0.24 for old ARM Windows tablets: the Surface RT on Windows RT 8.1 and the Surface 2 on Windows RT 8.1 or Windows 10 ARM32, with one file for both. It's my unofficial port of VideoLAN's VLC, and they don't make or support it. Upstream only makes x86, x64 and ARM64 builds. It's a native ARM32 (Thumb-2) build with PGO and ThinLTO: VLC, FFmpeg and Qt were profiled together on a real Surface 2. It has every plugin the official Windows build has, 345 of them, and FFmpeg 9. With NEON code for 10-bit HEVC, 1080p Main10 plays on a Surface 2. H.264 decodes on the GPU through Direct3D 9, and HEVC and VP9 decode in software. It has the RT look, dark in Kodi RT purple or another colour with slightly bigger controls for touch, or VLC's classic look. VLC's translations are included. I tested it on a Surface RT with RT 8.1 and on a Surface 2.",
+    "dateOriginal": "2026-12-04",
+    "dateSource": "2026-12-04",
+    "size": "53490688",
+    "dependencies": [
+      ".NET Framework 4.0 or newer, only for the installer. Windows RT 8.1 and Windows 10 already have it. VLC media player RT itself needs nothing else."
+    ],
+    "instructionSteps": [
+      "On Windows RT, jailbreak the device first. RT only runs unsigned desktop apps after a jailbreak.",
+      "Run VLC-RT-Setup-3.0.24-arm32.exe. It installs only for your user and doesn't need admin. In the setup you pick the look, and whether you want Play with VLC media player RT in the Explorer menu, Open with for video, audio and playlist files, and a desktop shortcut. Your default apps stay.",
+      "The files are not signed, so SmartScreen warns the first time. Click More info, then Run anyway.",
+      "To change the look later, use Tools > Preferences > Interface > Look. The language is in Tools > Preferences > Interface > Menus language.",
+      "VLC's own update check is off. New versions come from Ecureuil or the releases page, and a newer setup updates in place and keeps your settings."
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/hamed7ir/vlc-rt",
+      "https://github.com/hamed7ir/vlc-rt/releases/tag/v3.0.24",
+      "https://www.videolan.org/vlc/"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "VLC-RT-Setup-3.0.24-arm32.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "8.1",
+      "10"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/hamed7ir/vlc-rt/refs/tags/v3.0.24/branding/poster/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hamed7ir/vlc-rt/refs/tags/v3.0.24/branding/poster-3.0.24.png"
+    ],
+    "downloadUrl": "https://github.com/hamed7ir/vlc-rt/releases/download/v3.0.24/VLC-RT-Setup-3.0.24-arm32.exe",
+    "language": [
+      "en-US"
     ],
     "isTrial": false
   },
